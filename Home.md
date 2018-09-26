@@ -7,3 +7,5 @@ Para o desenvolvimento da aplicação será utilizado o Ionic, um SDK de softwar
 O servidor da aplicação será construído com o Node.js.  O Node.js foi planejado e criado para lidar especificamente com aplicações do tipo no qual estamos desenvolvendo, em rede. E mais, ele foi projetado para lidar com alta concorrência em tempo real. Com isso, ele é capaz de lidar com milhares de clientes conectados ao mesmo tempo, consumindo pouca memória e exigindo pouco processamento do servidor. 
 
 Como IDE, usaremos o Visual Studio Code. O que na verdade é um editor que vem com suporte para a sintaxe do ES6, bem como suporte a TypeScript. O Visual Studio Code é gratuito e funciona em macOS, Windows e Linux.
+
+##Fluxo de Desenvolvimento
