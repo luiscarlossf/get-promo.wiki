@@ -2,4 +2,8 @@
 O projeto get-promo tem o objetivo de desenvolver um sistema capaz de disseminar notícias e propaganda baseado na geolozalização e perfil do cliente. Terão dois tipos de usuários do sistema, o anunciante e o receptor dos anúncios. Ambos precisam se cadastrar antes no sistema para poder usufruir dos seus serviços. 
 
 ## Tecnologias
-Para o desenvolvimento da aplicação será utilizado o Ionic, um SDK de software livre completo para desenvolvimento de aplicativos móveis híbridos criado por Max Lynch, Ben Sperry e Adam Bradley da Drifty Co. em 2013. No Banco de Dados usaremos o Firebase, que é uma plataforma móvel do Google que ajuda você a expandir seu negócio e desenvolver rapidamente apps de alta qualidade. 
+Para o desenvolvimento da aplicação será utilizado o Ionic, um SDK de software livre completo para desenvolvimento de aplicativos móveis híbridos criado por Max Lynch, Ben Sperry e Adam Bradley da Drifty Co. em 2013. Em relação a persistência de dados, o SQLite é um banco de dados leve, simples e muito usado no mundo backend. Podendo ser usado junto ao Ionic, decidimos usar essa ferramenta no banco de dados. 
+
+O servidor da aplicação será construído com o Node.js.  O Node.js foi planejado e criado para lidar especificamente com aplicações do tipo no qual estamos desenvolvendo, em rede. E mais, ele foi projetado para lidar com alta concorrência em tempo real. Com isso, ele é capaz de lidar com milhares de clientes conectados ao mesmo tempo, consumindo pouca memória e exigindo pouco processamento do servidor. 
+
+Como IDE, usaremos o Visual Studio Code. O que na verdade é um editor que vem com suporte para a sintaxe do ES6, bem como suporte a TypeScript. O Visual Studio Code é gratuito e funciona em macOS, Windows e Linux.
