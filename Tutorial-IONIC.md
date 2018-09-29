@@ -54,7 +54,7 @@
 ### Ao final das instalações nosso ambiente Windows está configurado. 
 
 # Linux(Ubuntu/Debian)
-* Faça o download do NodeJS com os seguintes comandos:
+* Faça o download do NodeJS LTS com os seguintes comandos:
 
 `curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -`
 
