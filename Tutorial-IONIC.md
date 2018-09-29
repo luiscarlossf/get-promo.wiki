@@ -13,7 +13,7 @@
 ![](https://i.imgur.com/fGg2BRj.jpg)
 
    ### Iniciaremos a configuração do ambiente para Android. Vamos instalar o Java JDK.
-* Acesse o link http://www.oracle.com/technetwork/java/javase/downloads/index.html, selecione JDK download, faça o download da versão compatível com seu SO (32 ou 64 bits). Veja o path de onde você instalou, será necessário no próximo passo.
+* Acesse o link http://www.oracle.com/technetwork/java/javase/downloads/index.html, selecione JDK download(Java SE 11), faça o download da versão compatível com seu SO (32 ou 64 bits). Veja o path de onde você instalou, será necessário no próximo passo.
 * Agora vamos criar a variável JAVA_HOME no ambiente do windows, abra a tela de sistema com as teclas “windows + pause/break” ou vá em “painel de Controle / Sistema e Segurança / Sistema”.
 * Clique em “Configurações avançadas do sistema”.
 * Selecione Variáveis de ambiente.
