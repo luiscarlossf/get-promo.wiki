@@ -73,7 +73,7 @@
 
 `sudo apt-get install lib32z1 lib32ncurses5`
 
-# Criando o projeto
+# Criando Projeto
 
 * Para criar a estrutura inicial do projeto, vamos utilizar o gerador do Ionic CLI. Como o app é bastante simples, vamos utilizar o gerador blank do ionic.
 
