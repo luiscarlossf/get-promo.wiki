@@ -1,5 +1,5 @@
 # Windows
-  * Faça o download do NodeJS em https://nodejs.org/en/download/
+  * Faça o download do NodeJS em https://nodejs.org/en/download/.
   * Na instalação é necessário o NPM, não o remova.
 
 ![](http://www.tiagoporto.com/blog/wp-content/uploads/2015/12/node-npm-selected.png)
