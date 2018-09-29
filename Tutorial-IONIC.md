@@ -72,3 +72,16 @@
 * Se voce usa o Ubuntu 13.04 ou mais atualizado, `ia32-libs` não está disponivel, então utilize o seguinte comando: 
 
 `sudo apt-get install lib32z1 lib32ncurses5`
+
+# Criando o projeto
+
+* Para criar a estrutura inicial do projeto, vamos utilizar o gerador do Ionic CLI. Como o app é bastante simples, vamos utilizar o gerador blank do ionic.
+
+`ionic start weather blank`
+
+* Para executar, vá na pasta raiz do projeto criado, neste caso o nome do projeto é "weather" e digite o seguinte comando:
+
+`ionic server`
+
+
+
