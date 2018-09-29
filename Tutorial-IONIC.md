@@ -52,3 +52,23 @@
 ![](http://www.tiagoporto.com/blog/wp-content/uploads/2015/12/androi-sdk-manager-panel.png)
 
 ### Ao final das instalações nosso ambiente Windows está configurado. 
+
+# Linux(Ubuntu/Debian)
+* Faça o download do NodeJS com os seguintes comandos:
+
+`curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -`
+
+`sudo apt-get install -y nodejs`
+
+* Apos a instalação execute os seguintes comandos:
+
+``sudo npm install -g cordova``
+
+``sudo npm install -g ionic``
+### Iniciaremos a configuração do ambiente para Android.
+* Se você usa a versão 64 bits do Ubuntu/Debian, vai precisar instalar alguns pacotes 32 bits. 
+
+`$ sudo apt-get install ia32-libs`
+* Se voce usa o Ubuntu 13.04 ou mais atualizado, `ia32-libs` não está disponivel, então utilize o seguinte comando: 
+
+`$ sudo apt-get install lib32z1 lib32ncurses5 lib32bz2-1.0`
