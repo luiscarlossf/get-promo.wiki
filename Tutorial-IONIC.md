@@ -68,7 +68,7 @@
 ### Iniciaremos a configuração do ambiente para Android.
 * Se você usa a versão 64 bits do Ubuntu/Debian, vai precisar instalar alguns pacotes 32 bits. 
 
-`$ sudo apt-get install ia32-libs`
+`sudo apt-get install ia32-libs`
 * Se voce usa o Ubuntu 13.04 ou mais atualizado, `ia32-libs` não está disponivel, então utilize o seguinte comando: 
 
-`$ sudo apt-get install lib32z1 lib32ncurses5 lib32bz2-1.0`
+`sudo apt-get install lib32z1 lib32ncurses5`
