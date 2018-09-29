@@ -79,9 +79,12 @@
 
 `ionic start weather blank`
 
+* Após isso vá na pasta do Projeto "weather", siga o seguinte caminho: "nome_do_projeto"/src/pages/home. Você verá o arquivo "home.html", abra o arquivo e cole o seguinte codigo: https://pastebin.com/GQC4Gtvs.
+
 * Para executar, vá na pasta raiz do projeto criado, neste caso o nome do projeto é "weather" e digite o seguinte comando:
 
 `ionic server`
 
+* Agora so abrir o seguinte link no navegador: http://localhost:8102 e pronto!
 
 
