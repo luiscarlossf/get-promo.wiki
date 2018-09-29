@@ -26,7 +26,7 @@
 
 ![](http://www.tiagoporto.com/blog/wp-content/uploads/2015/12/adicionando-bin-do-java-variaveis-ambiente.png)
 
-* Com o Java configurado, agora precisamos do Apache Ant, o responsável por fazer o build de nosso aplicativo. Faça o download no link http://ant.apache.org/bindownload.cgi.
+* Com o Java configurado, agora precisamos do Apache Ant(1.10.X), o responsável por fazer o build de nosso aplicativo. Faça o download no link http://ant.apache.org/bindownload.cgi.
 
 * Após concluído o download, extraia o diretório para a raiz de C:.
 * Mais uma vez precisamos atualizar a variável path para acrescentar o Ant. Abra as variáveis de ambiente do windows novamente.
