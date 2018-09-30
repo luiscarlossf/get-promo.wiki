@@ -8,4 +8,4 @@ O servidor da aplicação será construído com o Node.js.  O Node.js foi planej
 
 Como IDE, usaremos o Visual Studio Code. O que na verdade é um editor que vem com suporte para a sintaxe do ES6, bem como suporte a TypeScript. O Visual Studio Code é gratuito e funciona em macOS, Windows e Linux.
 
-##Fluxo de Desenvolvimento
+## Fluxo de Desenvolvimento
