@@ -1,20 +1,5 @@
 O Ionic Storage disponibiliza um jeito prático de você realizar a persistência de dados de suas aplicações, o Ionic Storage. O Storage é um maneira fácil de armazenar pares de chave/valor e objetos JSON. Storage usa uma variedade de engenharias de armazenamento na sua estrutura interna, escolhendo a melhor dependendo do ambiente da aplicação. Quando rodada em um contexto de aplicação nativa, o Storage prioriza o uso do SQLite, já na web ou aplicações Web Progressivas, ele uso IndexedDB, WebSQL(depreciada) e localstorage, nessa ordem. 
 
-## Antes de começar
-Tenha certeza de que todo o ambiente de desenvolvimento foi configurado corretamente antes de continuar. Você pode ver o [Tutorial Ionic](https://github.com/luiscarlossf/get-promo/wiki/Tutorial-IONIC), que ensina como realizar essa tarefa de configuração de ambiente.
-
-Como o objetivo do tutorial é mostrar implementação da persistência de dados no Ionic, para não fugir do assunto, vamos usar como exemplo uma aplicação Ionic pronta, disponível no link abaixo:
-
-* [Aplicação Todo](https://www.facebook.com)
-
-> 1. Descompacte o arquivo **todo.zip**
-> 2. Abra o terminal no local onde o arquivo foi descompactado.
-> 2. Execute o comando abaixo para testar o aplicativo
-
-   `$ ionic serve`
-
-Lembrando que os conceitos apresentados nesse tutorial, poderão ser usados em qualquer outra aplicação.
-
 ## Uso
 > Primeiro, se você gostaria de usar SQLite, instale o cordova-sqlite-storage plugin:
 
@@ -50,7 +35,7 @@ import { IonicStorageModule } from '@ionic/storage';
 export class AppModule {}
 ```
 
-> Finalmente,injete em algum dos seus componentes or páginas: 
+> Finalmente,injete em algum dos seus componentes ou páginas: 
 
 ```
 import { Storage } from '@ionic/storage';
@@ -69,6 +54,21 @@ export class MyApp {
   });
 }
 ```
+
+## Antes de começar
+Tenha certeza de que todo o ambiente de desenvolvimento foi configurado corretamente antes de continuar. Você pode ver o [Tutorial Ionic](https://github.com/luiscarlossf/get-promo/wiki/Tutorial-IONIC), que ensina como realizar essa tarefa de configuração de ambiente.
+
+Como o objetivo do tutorial é mostrar implementação da persistência de dados no Ionic, para não fugir do assunto, vamos usar como exemplo uma aplicação Ionic pronta, disponível no link abaixo:
+
+* [Aplicação Todo](https://www.facebook.com)
+
+> 1. Descompacte o arquivo **todo.zip**
+> 2. Abra o terminal no local onde o arquivo foi descompactado.
+> 2. Execute o comando abaixo para testar o aplicativo
+
+   `$ ionic serve`
+
+Lembrando que os conceitos apresentados nesse tutorial, poderão ser usados em qualquer outra aplicação.
 
 ## Salvando os Dados Permanentemente com Storage
 A **aplicação todo** permite ao usuários:
