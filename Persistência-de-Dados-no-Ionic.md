@@ -9,3 +9,205 @@ Como o objetivo do tutorial é mostrar implementação da persistência de dados
 
 Lembrando que os conceitos apresentados nesse tutorial, pode ser usado em qualquer outra aplicação.
 
+## Uso
+Primeiro, se você gostaria de usar SQLite, instale o cordova-sqlite-storage plugin:
+
+`ionic cordova plugin add cordova-sqlite-storage`
+
+Próximo, instale o pacote (vem como padrão nas versões Ionic > V1):
+
+`npm install --save @ionic/storage`
+
+Depois disso, adicione na lista de imports na sua declaração NgModules (por exemplo, na src/app/app.module.ts):
+
+import { IonicStorageModule } from '@ionic/storage';
+
+`@NgModule({
+  declarations: [
+    // ...
+  ],
+  imports: [
+    BrowserModule,
+    IonicModule.forRoot(MyApp),
+    IonicStorageModule.forRoot()
+  ],
+  bootstrap: [IonicApp],
+  entryComponents: [
+    // ...
+  ],
+  providers: [
+    // ...
+  ]
+})
+export class AppModule {}`
+
+Finalmente,injete em algum dos seus componentes or páginas: 
+
+`import { Storage } from '@ionic/storage';
+
+export class MyApp {
+  constructor(private storage: Storage) { }
+
+  ...
+
+  // set a key/value
+  storage.set('name', 'Max');
+
+  // Or to get a key/value pair
+  storage.get('age').then((val) => {
+    console.log('Your age is', val);
+  });
+}`
+
+## Configurando Storage
+
+## Uso 
+A aplicação todo está funcionando normalmente, dados criados não estão sendo armazenado em algum lugar, assim que você recarregar a aplicação, você perderá todos os seus dados (o que não é ideal).
+
+O que vamos fazer agora é criar um serviço chamado Data que manipulará o armazenamento e recuperação de dados para nós. Usaremos o serviço Ionic Storage fornecido para nos ajudar a fazer isso. 
+
+Execute o seguinte comando para gerar um serviço Data:
+`ionic g provider Data`
+
+Modifique o arquivo **data.ts** para refletir o seguinte:
+`import { Storage } from '@ionic/storage';
+import { Injectable } from '@angular/core';
+ 
+@Injectable()
+export class Data {
+ 
+  constructor(public storage: Storage){
+ 
+  }
+ 
+  getData() {
+    return this.storage.get('todos'); 
+  }
+ 
+  save(data){
+    this.storage.set('todos', data);
+  }
+ 
+}`
+
+Crie a classe **Data**, declarando ela como um @Injectable
+
+No nosso construtor, insira a referência ao serviço Storage. 
+
+Nossa função save simplesmente pega todos os itens do array e salva isso no banco, sempre que os itens mudarem chamaremos essa função; 
+
+Precisamos também configurar o serviço Storage (isso requer um novo import no **@NgModule**), assim como o Data provider, no nosso arquivo **app.module.ts**.
+
+Modifique o arquivo **src/app/app.module.ts** para refletir o seguinte:
+
+`import { BrowserModule } from '@angular/platform-browser';
+import { NgModule, ErrorHandler } from '@angular/core';
+import { IonicApp, IonicModule, IonicErrorHandler } from 'ionic-angular';
+import { IonicStorageModule } from '@ionic/storage';
+import { MyApp } from './app.component';
+import { HomePage } from '../pages/home/home';
+import { AddItemPage } from '../pages/add-item/add-item';
+import { ItemDetailPage } from '../pages/item-detail/item-detail';
+import { Data } from '../providers/data';
+ 
+@NgModule({
+  declarations: [
+    MyApp,
+    HomePage,
+    AddItemPage,
+    ItemDetailPage
+  ],
+  imports: [
+    BrowserModule,
+    IonicModule.forRoot(MyApp),
+    IonicStorageModule.forRoot()
+  ],
+  bootstrap: [IonicApp],
+  entryComponents: [
+    MyApp,
+    HomePage,
+    AddItemPage,
+    ItemDetailPage
+  ],
+  providers: [Data, {provide: ErrorHandler, useClass: IonicErrorHandler}]
+})
+export class AppModule {}`
+
+Note que temos esses serviçoes declarados no array de providers, sem incluir nada nos arrays declarations ou entryComponents.
+
+Agora precisamos atualizar o **home.ts** para fazer uso desse novo serviço.
+
+Modifique o arquivo **src/pages/home/home.ts** para refletir o seguinte:
+`import { Component } from '@angular/core';
+import { ModalController, NavController } from 'ionic-angular';
+import { AddItemPage } from '../add-item/add-item'
+import { ItemDetailPage } from '../item-detail/item-detail';
+import { Data } from '../../providers/data';
+ 
+@Component({
+  selector: 'page-home',
+  templateUrl: 'home.html'
+})
+export class HomePage {
+ 
+  public items = [];
+ 
+  constructor(public navCtrl: NavController, public modalCtrl: ModalController, public dataService: Data) {
+ 
+    this.dataService.getData().then((todos) => {
+ 
+      if(todos){
+        this.items = todos;
+      }
+ 
+    });
+ 
+  }
+ 
+  ionViewDidLoad(){
+ 
+  }
+ 
+  addItem(){
+ 
+    let addModal = this.modalCtrl.create(AddItemPage);
+ 
+    addModal.onDidDismiss((item) => {
+ 
+          if(item){
+            this.saveItem(item);
+          }
+ 
+    });
+ 
+    addModal.present();
+ 
+  }
+ 
+  saveItem(item){
+    this.items.push(item);
+    this.dataService.save(this.items);
+  }
+ 
+  viewItem(item){
+    this.navCtrl.push(ItemDetailPage, {
+      item: item
+    });
+  }
+ 
+}`
+Pronto, aqui é o fim do nosso código. Novamente, estamos importando o serviço data e passando ele para nosso construtor. Estamos ainda configurando os **items** para ser vazios no início, e recuperando os dados usando o serviço data. Se há alguns itens retornados ele insere esses items na lista, caso contrário o array fica vazio novamente. 
+
+É importante notar aqui que o getData retorna um promise não o data em si. A recuperação dos dados do armazenamento é assícrona, o que significa que nossa aaplicação continuará rodando enquando os dados são carregados. Um promise nos permite fornecer alguma ação sempre que o carregamento dos dados for finalizado, sem ter que pausar a aplicação inteira. 
+
+Finalmente, nós também adicionamos a função **save** no serviço data quando um novo iteme é adicionado. Dessa forma, agora essa função atualizará nosso array de **items** com os novos dados mantidos, mas também salvará uma cópia no serviço data pra que esses dados estejam disponíveis na próxima vez que a aplicação for carregada. 
+
+
+
+
+
+
+
+
+
+
