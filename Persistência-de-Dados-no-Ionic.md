@@ -11,18 +11,18 @@ Como o objetivo do tutorial é mostrar implementação da persistência de dados
 > 2. Abra o terminal no local onde o arquivo foi descompactado.
 > 2. Execute o comando abaixo para testar o aplicativo
 
-   `ionic serve`
+   `$ ionic serve`
 
 Lembrando que os conceitos apresentados nesse tutorial, poderão ser usados em qualquer outra aplicação.
 
 ## Uso
 > Primeiro, se você gostaria de usar SQLite, instale o cordova-sqlite-storage plugin:
 
-`ionic cordova plugin add cordova-sqlite-storage`
+`$ ionic cordova plugin add cordova-sqlite-storage`
 
 > Em seguida, instale o pacote (vem como padrão nas versões Ionic > V1):
 
-`npm install --save @ionic/storage`
+`$ npm install --save @ionic/storage`
 
 > Depois disso, adicione na lista de imports na sua declaração **NgModules** (por exemplo, na **src/app/app.module.ts**):
 
@@ -83,7 +83,7 @@ O que vamos fazer agora é criar um serviço chamado **Data** que manipulará o 
 
 > Execute o seguinte comando para gerar um serviço **Data**:
 
-`ionic g provider Data`
+`$ ionic g provider Data`
 
 > Modifique o arquivo **data.ts** para refletir o seguinte:
 
