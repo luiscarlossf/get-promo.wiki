@@ -67,9 +67,9 @@ export class MyApp {
 ## Salvando os Dados Permanentemente com Storage
 A **aplicação todo** permite ao usuários:
 
-*Visualizar a lista de todo's
-*Adicionar novos todo's
-*Visualizar os detalhes do todo
+* Visualizar a lista de todo's
+* Adicionar novos todo's
+* Visualizar os detalhes do todo
 
 A **aplicação todo** está funcionando normalmente, só que os dados criados não estão sendo armazenado em algum lugar. Ou seja, assim que você recarregar a aplicação, você perderá todos os seus dados (o que não é ideal).
 
