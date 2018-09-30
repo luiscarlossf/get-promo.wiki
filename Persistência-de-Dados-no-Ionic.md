@@ -20,9 +20,10 @@ Lembrando que os conceitos apresentados nesse tutorial, pode ser usado em qualqu
 
 > Depois disso, adicione na lista de imports na sua declaração NgModules (por exemplo, na src/app/app.module.ts):
 
+```
 import { IonicStorageModule } from '@ionic/storage';
 
-```
+
 @NgModule({
   declarations: [
     // ...
