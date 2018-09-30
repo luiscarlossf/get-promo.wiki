@@ -110,7 +110,9 @@ export class Data {
 }
 ```
 
-Crie a classe **Data**, declarando ela como um **@Injectable**. No nosso construtor, insira a referência ao serviço **Storage**. Nossa função **save** simplesmente pega todos os itens do array e salva isso no banco, sempre que os itens mudarem chamaremos essa função; 
+Crie a classe **Data**, declarando ela como um **@Injectable**. No nosso construtor, insira a referência ao serviço **Storage**. 
+
+Nossa função **save** simplesmente pega todos os itens do array e salva isso no banco, sempre que os itens sofrer alguma mudança chamaremos essa função. 
 
 Precisamos também configurar o serviço **Storage** (isso requer um novo import no **@NgModule**), assim como o **Data provider** no nosso arquivo **app.module.ts**.
 
