@@ -3,7 +3,7 @@ Tenha certeza de que todo o ambiente de desenvolvimento foi configurado corretam
 
 Como o objetivo do tutorial é mostrar implementação da persistência de dados no Ionic, para não fugir do assunto, vamos usar como exemplo uma aplicação Ionic pronta, disponível no link abaixo:
 
-[Aplicação Todo](https://www.facebook.com)
+* [Aplicação Todo](https://www.facebook.com)
 
 Lembrando que os conceitos apresentados nesse tutorial, pode ser usado em qualquer outra aplicação.
 
