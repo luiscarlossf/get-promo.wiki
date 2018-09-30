@@ -59,10 +59,14 @@ export class MyApp {
   });
 }`
 
-## Configurando Storage
+## Salvando os Dados Permanentemente com Storage
+A aplicação todo permite ao usuários:
 
-## Uso 
-A aplicação todo está funcionando normalmente, dados criados não estão sendo armazenado em algum lugar, assim que você recarregar a aplicação, você perderá todos os seus dados (o que não é ideal).
+*     Visualizar a lista de todo's
+*     Adicionar novos todo's
+*     Visualizar os detalhes do todo
+
+A aplicação todo está funcionando normalmente, só que os dados criados não estão sendo armazenado em algum lugar. Ou seja, assim que você recarregar a aplicação, você perderá todos os seus dados (o que não é ideal).
 
 O que vamos fazer agora é criar um serviço chamado Data que manipulará o armazenamento e recuperação de dados para nós. Usaremos o serviço Ionic Storage fornecido para nos ajudar a fazer isso. 
 
