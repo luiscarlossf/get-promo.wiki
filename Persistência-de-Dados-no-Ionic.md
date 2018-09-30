@@ -7,7 +7,12 @@ Como o objetivo do tutorial é mostrar implementação da persistência de dados
 
 * [Aplicação Todo](https://www.facebook.com)
 
-Lembrando que os conceitos apresentados nesse tutorial, pode ser usado em qualquer outra aplicação.
+> 1. Descompacte o arquivo **todo.zip**
+> 2. Abra o terminal no local onde o arquivo foi descompactado.
+> 2. Execute o comando abaixo para testar o aplicativo
+`ionic serve`
+
+Lembrando que os conceitos apresentados nesse tutorial, poderão ser usados em qualquer outra aplicação.
 
 ## Uso
 > Primeiro, se você gostaria de usar SQLite, instale o cordova-sqlite-storage plugin:
