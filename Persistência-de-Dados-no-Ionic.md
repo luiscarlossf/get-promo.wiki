@@ -61,7 +61,7 @@ Tenha certeza de que todo o ambiente de desenvolvimento foi configurado corretam
 
 Como o objetivo do tutorial é mostrar implementação da persistência de dados no Ionic, para não fugir do assunto, vamos usar como exemplo uma aplicação Ionic pronta, disponível no link abaixo:
 
-* [Aplicação Todo](https://www.facebook.com)
+* [Aplicação Todo](https://drive.google.com/file/d/1IE-Cr-aohvtqJJ3O_LKgtn7oH0HcPeGc/view?usp=sharing)
 
 > 1. Descompacte o arquivo **todo.zip**
 > 2. Abra o terminal no local onde o arquivo foi descompactado.
@@ -222,6 +222,8 @@ Pronto, aqui é o fim do nosso código. Novamente, estamos importando o serviço
 É importante notar aqui que o **getData** retorna um **promise** não o dado em si. A recuperação dos dados do armazenamento é assícrona, o que significa que nossa aplicação continuará rodando enquanto os dados são carregados. Um **promise** nos permite fornecer alguma ação sempre que o carregamento dos dados for finalizado, sem ter que pausar a aplicação inteira. 
 
 Finalmente, também adicionamos a função **save** no serviço **Data** quando um novo **item** é adicionado. Dessa forma, agora essa função atualizará nosso array de **items** com os novos dados mantidos, mas também salvará uma cópia no serviço **Data** pra que esses dados estejam disponíveis na próxima vez que a aplicação for carregada. 
+
+A documentação completa do Ionic está disponível em https://ionicframework.com/docs/ .
 
 
 
