@@ -18,7 +18,7 @@ Lembrando que os conceitos apresentados nesse tutorial, pode ser usado em qualqu
 
 `npm install --save @ionic/storage`
 
-> Depois disso, adicione na lista de imports na sua declaração NgModules (por exemplo, na src/app/app.module.ts):
+> Depois disso, adicione na lista de imports na sua declaração **NgModules** (por exemplo, na **src/app/app.module.ts**):
 
 ```
 import { IonicStorageModule } from '@ionic/storage';
@@ -65,17 +65,17 @@ export class MyApp {
 ```
 
 ## Salvando os Dados Permanentemente com Storage
-A aplicação todo permite ao usuários:
+A **aplicação todo** permite ao usuários:
 
-*     Visualizar a lista de todo's
-*     Adicionar novos todo's
-*     Visualizar os detalhes do todo
+*Visualizar a lista de todo's
+*Adicionar novos todo's
+*Visualizar os detalhes do todo
 
-A aplicação todo está funcionando normalmente, só que os dados criados não estão sendo armazenado em algum lugar. Ou seja, assim que você recarregar a aplicação, você perderá todos os seus dados (o que não é ideal).
+A **aplicação todo** está funcionando normalmente, só que os dados criados não estão sendo armazenado em algum lugar. Ou seja, assim que você recarregar a aplicação, você perderá todos os seus dados (o que não é ideal).
 
-O que vamos fazer agora é criar um serviço chamado Data que manipulará o armazenamento e recuperação de dados para nós. Usaremos o serviço Ionic Storage fornecido para nos ajudar a fazer isso. 
+O que vamos fazer agora é criar um serviço chamado **Data** que manipulará o armazenamento e recuperação de dados para nós. Usaremos o serviço **Ionic Storage** fornecido para nos ajudar a fazer isso. 
 
-> Execute o seguinte comando para gerar um serviço Data:
+> Execute o seguinte comando para gerar um serviço **Data**:
 
 `ionic g provider Data`
 
@@ -103,13 +103,9 @@ export class Data {
 }
 ```
 
-Crie a classe **Data**, declarando ela como um @Injectable
+Crie a classe **Data**, declarando ela como um **@Injectable**. No nosso construtor, insira a referência ao serviço **Storage**. Nossa função **save** simplesmente pega todos os itens do array e salva isso no banco, sempre que os itens mudarem chamaremos essa função; 
 
-No nosso construtor, insira a referência ao serviço Storage. 
-
-Nossa função save simplesmente pega todos os itens do array e salva isso no banco, sempre que os itens mudarem chamaremos essa função; 
-
-Precisamos também configurar o serviço Storage (isso requer um novo import no **@NgModule**), assim como o Data provider, no nosso arquivo **app.module.ts**.
+Precisamos também configurar o serviço **Storage** (isso requer um novo import no **@NgModule**), assim como o **Data provider** no nosso arquivo **app.module.ts**.
 
 > Modifique o arquivo **src/app/app.module.ts** para refletir o seguinte:
 
@@ -148,7 +144,7 @@ import { Data } from '../providers/data';
 export class AppModule {}
 ```
 
-Note que temos esses serviçoes declarados no array de providers, sem incluir nada nos arrays declarations ou entryComponents.
+Note que temos esses serviços declarados no array de **providers**, sem incluir nada nos arrays **declarations** ou **entryComponents**.
 
 Agora precisamos atualizar o **home.ts** para fazer uso desse novo serviço.
 
@@ -214,11 +210,11 @@ export class HomePage {
  
 }
 ```
-Pronto, aqui é o fim do nosso código. Novamente, estamos importando o serviço data e passando ele para nosso construtor. Estamos ainda configurando os **items** para ser vazios no início, e recuperando os dados usando o serviço data. Se há alguns itens retornados ele insere esses items na lista, caso contrário o array fica vazio novamente. 
+Pronto, aqui é o fim do nosso código. Novamente, estamos importando o serviço **Data** e passando ele para nosso construtor. Estamos ainda configurando o **items** para ser vazio no início, e recuperando os dados usando o serviço **Data**. Se alguns itens forem retornados, ele insere esses items na lista, caso contrário o array fica vazio novamente. 
 
-É importante notar aqui que o getData retorna um promise não o data em si. A recuperação dos dados do armazenamento é assícrona, o que significa que nossa aaplicação continuará rodando enquando os dados são carregados. Um promise nos permite fornecer alguma ação sempre que o carregamento dos dados for finalizado, sem ter que pausar a aplicação inteira. 
+É importante notar aqui que o **getData** retorna um **promise** não o dado em si. A recuperação dos dados do armazenamento é assícrona, o que significa que nossa aplicação continuará rodando enquanto os dados são carregados. Um **promise** nos permite fornecer alguma ação sempre que o carregamento dos dados for finalizado, sem ter que pausar a aplicação inteira. 
 
-Finalmente, nós também adicionamos a função **save** no serviço data quando um novo iteme é adicionado. Dessa forma, agora essa função atualizará nosso array de **items** com os novos dados mantidos, mas também salvará uma cópia no serviço data pra que esses dados estejam disponíveis na próxima vez que a aplicação for carregada. 
+Finalmente, também adicionamos a função **save** no serviço **Data** quando um novo **item** é adicionado. Dessa forma, agora essa função atualizará nosso array de **items** com os novos dados mantidos, mas também salvará uma cópia no serviço **Data** pra que esses dados estejam disponíveis na próxima vez que a aplicação for carregada. 
 
 
 
