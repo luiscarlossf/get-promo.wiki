@@ -1,83 +1,5 @@
-O Ionic Storage disponibiliza um jeito prático de você realizar a persistência de dados de suas aplicações, o Ionic Storage. O Storage é um maneira fácil de armazenar pares de chave/valor e objetos JSON. Storage usa uma variedade de engenharias de armazenamento na sua estrutura interna, escolhendo a melhor dependendo do ambiente da aplicação. Quando rodada em um contexto de aplicação nativa, o Storage prioriza o uso do SQLite, já na web ou aplicações Web Progressivas, ele uso IndexedDB, WebSQL(depreciada) e localstorage, nessa ordem. 
+O Ionic Storage disponibiliza um jeito prático de você realizar a persistência de dados de suas aplicações, o Ionic Storage. O Storage é um maneira fácil de armazenar pares de chave/valor e objetos JSON. Storage usa uma variedade de mecanismos de armazenamento na sua estrutura interna, escolhendo a melhor dependendo do ambiente da aplicação. Quando rodada em um contexto de aplicação nativa, o Storage prioriza o uso do SQLite, já na Web ou aplicações Web Progressivas, ele usa IndexedDB, WebSQL(depreciada) e localstorage, nessa ordem. 
 
-## Uso de modo geral
-> Primeiro, se você gostaria de usar SQLite, instale o cordova-sqlite-storage plugin:
-
-`$ ionic cordova plugin add cordova-sqlite-storage`
-
-> Em seguida, instale o pacote (vem como padrão nas versões Ionic > V1):
-
-`$ npm install --save @ionic/storage`
-
-> Depois disso, adicione na lista de imports na sua declaração **NgModules** (por exemplo, na **src/app/app.module.ts**):
-
-``` js
-import { IonicStorageModule } from '@ionic/storage';
-
-
-@NgModule({
-  declarations: [
-    // ...
-  ],
-  imports: [
-    BrowserModule,
-    IonicModule.forRoot(MyApp),
-    IonicStorageModule.forRoot()
-  ],
-  bootstrap: [IonicApp],
-  entryComponents: [
-    // ...
-  ],
-  providers: [
-    // ...
-  ]
-})
-export class AppModule {}
-```
-
-> Finalmente,injete em algum dos seus componentes ou páginas: 
-
-``` js
-import { Storage } from '@ionic/storage';
-
-export class MyApp {
-  constructor(private storage: Storage) { }
-
-  ...
-
-  // set a key/value
-  storage.set('name', 'Max');
-
-  // Or to get a key/value pair
-  storage.get('age').then((val) => {
-    console.log('Your age is', val);
-  });
-}
-```
-
-### Configurando Storage
-
-O mecanismo de armazenamento pode ser configurado com prioridades específicas do mecanismo de armazenamento ou com opções de configuração personalizadas para passar para o localForage. Veja a documentação de configuração do localForage para opções possíveis: https://github.com/localForage/localForage#configuration
-
-Observação: As configurações personalizadas serão unidas com a configuração padrão.
-
-``` js
-import { IonicStorageModule } from '@ionic/storage';
-
-@NgModule({
-  declarations: [...],
-  imports: [
-    IonicStorageModule.forRoot({
-      name: '__mydb',
-         driverOrder: ['indexeddb', 'sqlite', 'websql']
-    })
-  ],
-  bootstrap: [...],
-  entryComponents: [...],
-   providers: [...]
-})
-export class AppModule { }
-```
 
 ## Preliminares 
 
@@ -251,6 +173,84 @@ Finalmente, também adicionamos a função **save** no serviço **Data** quando 
 
 A documentação completa do Ionic está disponível em https://ionicframework.com/docs/ .
 
+## Uso de modo geral
+> Primeiro, se você gostaria de usar SQLite, instale o cordova-sqlite-storage plugin:
+
+`$ ionic cordova plugin add cordova-sqlite-storage`
+
+> Em seguida, instale o pacote (vem como padrão nas versões Ionic > V1):
+
+`$ npm install --save @ionic/storage`
+
+> Depois disso, adicione na lista de imports na sua declaração **NgModules** (por exemplo, na **src/app/app.module.ts**):
+
+``` js
+import { IonicStorageModule } from '@ionic/storage';
+
+
+@NgModule({
+  declarations: [
+    // ...
+  ],
+  imports: [
+    BrowserModule,
+    IonicModule.forRoot(MyApp),
+    IonicStorageModule.forRoot()
+  ],
+  bootstrap: [IonicApp],
+  entryComponents: [
+    // ...
+  ],
+  providers: [
+    // ...
+  ]
+})
+export class AppModule {}
+```
+
+> Finalmente, injete em algum dos seus componentes ou páginas: 
+
+``` js
+import { Storage } from '@ionic/storage';
+
+export class MyApp {
+  constructor(private storage: Storage) { }
+
+  ...
+
+  // set a key/value
+  storage.set('name', 'Max');
+
+  // Or to get a key/value pair
+  storage.get('age').then((val) => {
+    console.log('Your age is', val);
+  });
+}
+```
+
+### Configurando Storage
+
+O mecanismo de armazenamento pode ser configurado com prioridades específicas do mecanismo de armazenamento ou com opções de configuração personalizadas para passar para o localForage. Veja a documentação de configuração do localForage para opções possíveis: https://github.com/localForage/localForage#configuration
+
+Observação: As configurações personalizadas serão unidas com a configuração padrão.
+
+``` js
+import { IonicStorageModule } from '@ionic/storage';
+
+@NgModule({
+  declarations: [...],
+  imports: [
+    IonicStorageModule.forRoot({
+      name: '__mydb',
+      driverOrder: ['indexeddb', 'sqlite', 'websql']
+    })
+  ],
+  bootstrap: [...],
+  entryComponents: [...],
+   providers: [...]
+})
+export class AppModule { }
+```
 
 
 
