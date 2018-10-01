@@ -28,6 +28,8 @@ A **aplicação todo** está funcionando normalmente, só que os dados criados n
 
 O que vamos fazer agora é criar um serviço chamado **Data** que manipulará o armazenamento e recuperação de dados para nós. Usaremos o serviço **Ionic Storage** fornecido para nos ajudar a fazer isso. 
 
+### Criando e Definindo Data provider
+
 > Execute o seguinte comando para gerar um serviço **Data**:
 
 `$ ionic g provider Data`
@@ -59,6 +61,8 @@ export class Data {
 Crie a classe **Data**, declarando ela como um **@Injectable**. No nosso construtor, insira a referência ao serviço **Storage**. 
 
 Nossa função **save** simplesmente pega todos os itens do array e salva isso no banco, sempre que os itens sofrer alguma mudança chamaremos essa função. 
+
+### Configurando Storage
 
 Precisamos também configurar o serviço **Storage** (isso requer um novo import no **@NgModule**), assim como o **Data provider** no nosso arquivo **app.module.ts**.
 
@@ -101,6 +105,7 @@ export class AppModule {}
 
 Note que temos esses serviços declarados no array de **providers**, sem incluir nada nos arrays **declarations** ou **entryComponents**.
 
+### Aplicando o serviço Data
 Agora precisamos atualizar o **home.ts** para fazer uso desse novo serviço.
 
 > Modifique o arquivo **src/pages/home/home.ts** para refletir o seguinte:
@@ -173,7 +178,7 @@ Finalmente, também adicionamos a função **save** no serviço **Data** quando 
 
 A documentação completa do Ionic está disponível em https://ionicframework.com/docs/ .
 
-## Uso de modo geral
+## Uso do Storage de modo geral
 > Primeiro, se você gostaria de usar SQLite, instale o cordova-sqlite-storage plugin:
 
 `$ ionic cordova plugin add cordova-sqlite-storage`
