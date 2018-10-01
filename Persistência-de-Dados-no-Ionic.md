@@ -11,7 +11,7 @@ O Ionic Storage disponibiliza um jeito prático de você realizar a persistênci
 
 > Depois disso, adicione na lista de imports na sua declaração **NgModules** (por exemplo, na **src/app/app.module.ts**):
 
-```
+``` js
 import { IonicStorageModule } from '@ionic/storage';
 
 
@@ -37,7 +37,7 @@ export class AppModule {}
 
 > Finalmente,injete em algum dos seus componentes ou páginas: 
 
-```
+``` js
 import { Storage } from '@ionic/storage';
 
 export class MyApp {
@@ -112,7 +112,7 @@ O que vamos fazer agora é criar um serviço chamado **Data** que manipulará o 
 
 > Modifique o arquivo **data.ts** para refletir o seguinte:
 
-```
+``` js
 import { Storage } from '@ionic/storage';
 import { Injectable } from '@angular/core';
  
@@ -142,7 +142,7 @@ Precisamos também configurar o serviço **Storage** (isso requer um novo import
 
 > Modifique o arquivo **src/app/app.module.ts** para refletir o seguinte:
 
-```
+``` js
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule, ErrorHandler } from '@angular/core';
 import { IonicApp, IonicModule, IonicErrorHandler } from 'ionic-angular';
@@ -183,7 +183,7 @@ Agora precisamos atualizar o **home.ts** para fazer uso desse novo serviço.
 
 > Modifique o arquivo **src/pages/home/home.ts** para refletir o seguinte:
 
-```
+``` js
 import { Component } from '@angular/core';
 import { ModalController, NavController } from 'ionic-angular';
 import { AddItemPage } from '../add-item/add-item'
