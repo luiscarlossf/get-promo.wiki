@@ -17,7 +17,7 @@ Como o objetivo do tutorial é mostrar implementação da persistência de dados
 
 Lembrando que os conceitos apresentados nesse tutorial, poderão ser usados em qualquer outra aplicação.
 
-## Salvando os Dados Permanentemente com Storage
+## Salvando os dados permanentemente com o Storage
 A **aplicação todo** permite ao usuários:
 
 * Visualizar a lista de todo's
