@@ -7,7 +7,7 @@ Tenha certeza de que todo o ambiente de desenvolvimento foi configurado corretam
 
 Como o objetivo do tutorial é mostrar implementação da persistência de dados no Ionic, para não fugir do assunto, vamos usar como exemplo uma aplicação Ionic pronta, disponível no link abaixo:
 
-* [Aplicação Todo](https://drive.google.com/file/d/1IE-Cr-aohvtqJJ3O_LKgtn7oH0HcPeGc/view?usp=sharing)
+* [Aplicação Todo](https://mega.nz/#!6SBRAYqK)
 
 > 1. Descompacte o arquivo **todo.zip**
 > 2. Abra o terminal no local onde o arquivo foi descompactado.
