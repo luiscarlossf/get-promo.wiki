@@ -8,6 +8,7 @@ Tenha certeza de que todo o ambiente de desenvolvimento foi configurado corretam
 Como o objetivo do tutorial é mostrar implementação da persistência de dados no Ionic, para não fugir do assunto, vamos usar como exemplo uma aplicação Ionic pronta, disponível no link abaixo:
 
 * [Aplicação Todo](https://mega.nz/#!TDAngYRL)
+
 Chave de Decodificação: `!QYQtjcLRLpMQmjgqrWk5TZ_5zmIEOEHGVyUkdNAfk5c`
 
 > 1. Descompacte o arquivo **todo.zip**
