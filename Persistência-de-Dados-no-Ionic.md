@@ -55,6 +55,30 @@ export class MyApp {
 }
 ```
 
+### Configurando Storage
+
+O mecanismo de armazenamento pode ser configurado com prioridades específicas do mecanismo de armazenamento ou com opções de configuração personalizadas para passar para o localForage. Veja a documentação de configuração do localForage para opções possíveis: https://github.com/localForage/localForage#configuration
+
+Observação: As configurações personalizadas serão unidas com a configuração padrão.
+
+``` js
+import { IonicStorageModule } from '@ionic/storage';
+
+@NgModule({
+  declarations: [...],
+  imports: [
+    IonicStorageModule.forRoot({
+      name: '__mydb',
+         driverOrder: ['indexeddb', 'sqlite', 'websql']
+    })
+  ],
+  bootstrap: [...],
+  entryComponents: [...],
+   providers: [...]
+})
+export class AppModule { }
+```
+
 ## Preliminares 
 
 Tenha certeza de que todo o ambiente de desenvolvimento foi configurado corretamente antes de continuar. Você pode ver o [Tutorial Ionic](https://github.com/luiscarlossf/get-promo/wiki/Tutorial-IONIC), que ensina como realizar essa tarefa de configuração de ambiente.
