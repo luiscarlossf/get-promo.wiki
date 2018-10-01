@@ -40,7 +40,7 @@ O que vamos fazer agora é criar um serviço chamado **Data** que manipulará o 
 
 `$ ionic g provider Data`
 
-> Modifique o arquivo **data.ts** para refletir o seguinte:
+> Modifique o arquivo **./src/providers/data/data.ts** para refletir o seguinte:
 
 ``` js
 import { Storage } from '@ionic/storage';
@@ -70,7 +70,7 @@ Nossa função **save** simplesmente pega todos os itens do array e salva isso n
 
 ### Configurando Storage
 
-Precisamos também configurar o serviço **Storage** (isso requer um novo import no **@NgModule**), assim como o **Data provider** no nosso arquivo **app.module.ts**.
+Precisamos também configurar o serviço **Storage** (isso requer um novo import no **@NgModule** localizado em **./src/app/**), assim como o **Data provider** no nosso arquivo **app.module.ts**.
 
 > Modifique o arquivo **src/app/app.module.ts** para refletir o seguinte:
 
