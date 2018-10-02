@@ -83,7 +83,7 @@
 
 * Para executar, vá na pasta raiz do projeto criado, neste caso o nome do projeto é "weather" e digite o seguinte comando:
 
-`ionic server`
+`ionic serve`
 
 * Agora so abrir o seguinte link no navegador: http://localhost:8102 e pronto!
 
