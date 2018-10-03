@@ -61,7 +61,7 @@ Crie uma nova pasta, chamada **api**, e dentro dessa pasta crie 3 novas: **contr
 
 A estrutura do projeto deve estar conforme a imagem abaixo:
 
-![](https://imgur.com/8bTMjy6)
+![](https://i.imgur.com/8bTMjy6.png)
 
 ### Começando as modificações
 
@@ -272,19 +272,19 @@ Após iniciar o serviço de DB, reabra a janela do terminal onde o servidor foi 
 ### Exemplos de Teste com Postman:
 
 ##### Listando Tasks:
-![](https://imgur.com/q2RA40R)
+![](https://imgur.com/q2RA40R.png)
 
 ##### Listando Task Específica:
-![](https://imgur.com/TleiNlw)
+![](https://imgur.com/TleiNlw.png)
 
 ##### Criando Tasks:
-![](https://imgur.com/H6BVzFB)
+![](https://imgur.com/H6BVzFB.png)
 
 ##### Atualizando Task Específica:
-![](https://imgur.com/uajOB7c)
+![](https://imgur.com/uajOB7c.png)
 
 ##### Removendo Task Específica:
-![](https://imgur.com/a7QxbQ5)
+![](https://imgur.com/a7QxbQ5.png)
 
 
 
