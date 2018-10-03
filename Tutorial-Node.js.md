@@ -324,4 +324,3 @@ Após iniciar o serviço de DB, reabra a janela do terminal onde o servidor foi 
 ![](https://imgur.com/a7QxbQ5.png)
 
 
-
