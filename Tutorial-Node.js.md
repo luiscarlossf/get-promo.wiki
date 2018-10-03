@@ -10,7 +10,7 @@
 
 ###  Instalação do MongoDB
 
-Windows:
+##### Windows:
 
 1. Acessar o seguinte link: https://www.mongodb.com/download-center#community
 
@@ -32,42 +32,32 @@ Windows:
 
 9. Execute o comando `mongo --version` no terminal para verificar se está tudo correto.
 
+##### Linux:
 
-
-Linux:
-
-1. Open the Command-line terminal and import the public GPG key. Just run the following commands. Copy and paste ( note – it’s one line of code, not separate lines ) these commands in the terminal.
-
+1. Copie, cole e execute o seguinte comando no terminal:
 ``sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 0C49F3730359A14518585931BC711F9BA15703C6``
 
-2. Next, we’ll create the “/etc/apt/sources.list.d/mongodb-org-3.4.list” list file ( note – it’s one line of code, not separate lines…so copy it all ).
-
+2. Crie o arquivo “/etc/apt/sources.list.d/mongodb-org-3.4.list”:
 ``echo "deb [ arch=amd64,arm64 ] http://repo.mongodb.org/apt/ubuntu xenial/mongodb-org/3.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.4.list``
 
-3. Run the system update: ``sudo apt-get update``
+3. Atualize o sistema: ``sudo apt-get update``
 
-Step 4: Finally, install the latest stable version of MongoDB.
-
+4. Instale a versão estável mais recente do MongoDB.
 ``sudo apt-get install -y mongodb-org``
 
-Step 5: After installation, create a directory with name “data” and sub-directory with name “db” inside you home directory. Otherwise, you may get problem with starting the MongoDB.
-
+5. Crie um diretório data e um subdiretório db na raiz do sistema.
 ``sudo mkdir -p /data/db/``
 
-Step 6: Give the directory “/data” enough permission
-
+6. Dê permissões suficientes ao diretório data:
 ``sudo chmod -R 775 /data/``
 
-Step 7: Create a configuration file with name “mongodb.service” to setup unit file.
-
+7. Criar um arquivo de configuração:
 ``sudo touch /etc/systemd/system/mongodb.service``
 
-Step 8: Open the above created file with a text editor of your choice. I prefer nano command line text editor.
-
+8. Edite o arquivo criado acima:
 ``sudo nano /etc/systemd/system/mongodb.service``
 
-Step 9 : Paste the following line of codes inside the editor and save this file.
-
+9. Cole o texto abaixo no arquivo selecionado acima:
 ```
 [Unit]
 Description=High-performance, schema-free document-oriented database
@@ -80,15 +70,9 @@ ExecStart=/usr/bin/mongod --quiet --config /etc/mongod.conf
 [Install]
 WantedBy=multi-user.target
 ```
-Save the above file use “Ctrl+o” key. Then exit the “nano” editor using key – “Ctrl+x“.
+Salvar - Ctrl-O / Sair - Ctrl- X
 
-Step 10: Finally, you can start the MongoDB server. Paste the following command.
-
-``sudo systemctl start mongodb``
-
-Step 11: You can check the running status of MongoDB server with the following command.
-
-``sudo systemctl status mongodb``
+10. Execute o comando ``mongo`` e observe se ocorrem erros.
 
 _________
 
