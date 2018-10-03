@@ -55,6 +55,7 @@ Execute os seguintes comandos no prompt para instalação de módulos do NodeJS 
 ```
 npm install express --save 
 npm install --save-dev nodemon
+npm install body-parser
 ```
 
 Crie uma nova pasta, chamada **api**, e dentro dessa pasta crie 3 novas: **controllers**, **models** e **routes**. Dentro da pasta controllers, crie o arquivo **todoListController.js** . Dentro da pasta models, crie o arquivo **todoListModel.js** . Dentro da pasta routes, crie o arquivo **todoListRoutes.js** .
