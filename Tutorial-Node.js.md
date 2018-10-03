@@ -316,7 +316,7 @@ Basicamente, o que está sendo feito no arquivo **server.js** é:
 - A efetivação do *Model* criado 
 - O registro das *Routes* criadas no servidor
 
-Abra o terminal e digite o comando ``mongod`` para iniciar o serviço de banco de dados.
+Abra o terminal e digite o comando ``mongod`` (Windows) ou ``mongo`` (Linux) para iniciar o serviço de banco de dados.
 
 Após iniciar o serviço de DB, reabra a janela do terminal onde o servidor foi executado pela primeira vez e digite **rs** (o servidor será reiniciado).
 
