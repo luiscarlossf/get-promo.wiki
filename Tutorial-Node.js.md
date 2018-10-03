@@ -92,6 +92,7 @@ Execute os seguintes comandos no prompt para instalação de módulos do NodeJS 
 npm install express --save 
 npm install --save-dev nodemon
 npm install body-parser
+npm install mongoose --save
 ```
 
 Crie uma nova pasta, chamada **api**, e dentro dessa pasta crie 3 novas: **controllers**, **models** e **routes**. Dentro da pasta controllers, crie o arquivo **todoListController.js** . Dentro da pasta models, crie o arquivo **todoListModel.js** . Dentro da pasta routes, crie o arquivo **todoListRoutes.js** .
@@ -132,10 +133,6 @@ Se estiver tudo ok, minimize a janela do prompt de comando.
 
 
 ### Configurando Models
-
-Abra uma nova janela do prompt de comando  e execute o seguinte comando:
-
-``npm install mongoose --save``
 
 O Mongoose, módulo do NodeJS instalado anteriormente, será usado para interagir com uma instância do banco de dados. Vá até o arquivo **todoListModel.js** e copie e cole o seguinte código:
 
