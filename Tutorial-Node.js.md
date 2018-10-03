@@ -1,14 +1,14 @@
-## Criando uma API RESTful com NodeJS e MongoDB
+# Criando uma API RESTful com NodeJS e MongoDB
 
 **REST** significa **Representational State Transfer.** Em português, **Transferência de Estado Representacional.** Trata-se de uma abstração da arquitetura da Web. Resumidamente, o REST consiste em princípios/regras/constraints que, quando seguidas, permitem a criação de um projeto com interfaces bem definidas. Desta forma, permitindo, por exemplo, que aplicações se comuniquem.
 
-#### Pré-requisitos:
+### Pré-requisitos:
 
 - Instalar **NodeJS** (já apresentado na instalação do IONIC)
 - Instalar **MongoDB** (Database)
 - Instalar **Postman** (pode ser instalado como app no Google Chrome)
 
-####  Instalação do MongoDB
+###  Instalação do MongoDB
 
 Windows:
 
@@ -46,7 +46,7 @@ Iremos construir uma aplicação CRUD que gerencia tasks (tarefas). Cada Task po
 
 
 
-#### Organizando a Estrutura do Projeto
+### Organizando a Estrutura do Projeto
 
 Crie uma pasta chamada **simpleapi**, abra o terminal de comando e vá para essa pasta. Digite  `npm init` , aperte enter até que apareça uma pergunta e responda **yes** no fim para concluir a criação do arquivo **package.json**.
 
@@ -61,11 +61,9 @@ Crie uma nova pasta, chamada **api**, e dentro dessa pasta crie 3 novas: **contr
 
 A estrutura do projeto deve estar conforme a imagem abaixo:
 
-<files.png>
+![](https://imgur.com/8bTMjy6)
 
-
-
-#### Começando as modificações
+### Começando as modificações
 
 Acesse o arquivo **package.json**, e modifique a seção **scripts** do arquivo, de modo que fique desta maneira:
 
@@ -96,7 +94,7 @@ Se estiver tudo ok, minimize a janela do prompt de comando.
 
 
 
-#### Configurando Models
+### Configurando Models
 
 Abra uma nova janela do prompt de comando  e execute o seguinte comando:
 
@@ -135,7 +133,7 @@ O Schema acima define os dados que serão salvos no banco de dados. Será um con
 
 
 
-#### Configurando Routes
+### Configurando Routes
 
 **Routes** são as formas nas quais uma aplicação responde à requisição de clientes. 
 
@@ -164,7 +162,7 @@ Como pode-se perceber no código acima, foi criado um require do arquivo **todoL
 
 
 
-#### Configurando Controllers
+### Configurando Controllers
 
 Copie e cole o seguinte código no arquivo **todoListController.js**:
 
@@ -232,7 +230,7 @@ Nesse controller, foram escritas 5 funções:
 
 
 
-#### Finalizando o servidor
+### Finalizando o servidor
 
 Copie e cole o seguinte código no arquivo **server.js**:
 
@@ -271,17 +269,22 @@ Após iniciar o serviço de DB, reabra a janela do terminal onde o servidor foi 
 
 
 
-#### Exemplos de Teste com Postman:
+### Exemplos de Teste com Postman:
 
 ##### Listando Tasks:
+![](https://imgur.com/q2RA40R)
 
 ##### Listando Task Específica:
+![](https://imgur.com/TleiNlw)
 
 ##### Criando Tasks:
+![](https://imgur.com/H6BVzFB)
 
 ##### Atualizando Task Específica:
+![](https://imgur.com/uajOB7c)
 
 ##### Removendo Task Específica:
+![](https://imgur.com/a7QxbQ5)
 
 
 
