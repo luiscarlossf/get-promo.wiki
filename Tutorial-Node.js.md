@@ -1,6 +1,6 @@
 # Criando uma API RESTful com NodeJS e MongoDB
 
-**REST** significa **Representational State Transfer.** Em português, **Transferência de Estado Representacional.** Trata-se de uma abstração da arquitetura da Web. Resumidamente, o REST consiste em princípios/regras/constraints que, quando seguidas, permitem a criação de um projeto com interfaces bem definidas. Desta forma, permitindo, por exemplo, que aplicações se comuniquem.
+**REST** significa **Representational State Transfer.** Em português, **Transferência de Estado Representacional.** Trata-se de um estilo de arquitetura que define um conjunto de restrições e propriedades baseados em HTTP. Resumidamente, o REST consiste em princípios/regras/constraints que, quando seguidas, permitem a criação de um projeto com interfaces bem definidas. Desta forma, permitindo, por exemplo, que aplicações se comuniquem.
 
 ### Pré-requisitos:
 
