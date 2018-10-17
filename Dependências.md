@@ -31,10 +31,10 @@ Na barra de acesso superior do atom:
 Packages > Settings View > Install Packages/Themes
 Busque por esses 4 Pacotes:
 
-	* platformio-ide-terminal - Terminal dentro do Atom
-        * atom-typescript - Reconhecer a linguaguem TypeScript
-        * ionic-preview - Previsão do app em tempo real no Atom
-        * autocomplete-ionic-framework - Suporte para escrita do código
+* platformio-ide-terminal - Terminal dentro do Atom
+* atom-typescript - Reconhecer a linguaguem TypeScript
+* ionic-preview - Previsão do app em tempo real no Atom
+* autocomplete-ionic-framework - Suporte para escrita do código
 
 
 
