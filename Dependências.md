@@ -1,4 +1,3 @@
-# Dependências 
 Instalação necessária:
 * NodeJS
 * NPM
