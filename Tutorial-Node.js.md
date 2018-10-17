@@ -84,7 +84,7 @@ Iremos construir uma aplicação CRUD que gerencia tasks (tarefas). Cada Task po
 
 ### Organizando a Estrutura do Projeto
 
-Crie uma pasta chamada **simpleapi**, abra o terminal de comando e vá para essa pasta. Digite  `npm init` , aperte enter até que apareça uma pergunta e responda **yes** no fim para concluir a criação do arquivo **package.json**.
+Crie uma pasta chamada **todoListApi**, abra o terminal de comando e vá para essa pasta. Digite  `npm init` , aperte enter até que apareça uma pergunta e responda **yes** no fim para concluir a criação do arquivo **package.json**.
 
 Execute os seguintes comandos no prompt para instalação de módulos do NodeJS necessários para o tutorial:
 
