@@ -49,15 +49,15 @@ Exemplos de comando
 
 Dicas importantes
 
-	[Docs](http://ionicframework.com/docs/)
-	[Link com conceitos úteis](https://medium.com/ez-devs/come%C3%A7ando-com-ionic-2-e-angular-2-b73ab1b1e6e4)
-	[Link com passo a passo desde instalação](https://tableless.com.br/criando-uma-aplicacao-movel-com-ionic-2-e-angular-2-em-dez-passos/)
+[Docs](http://ionicframework.com/docs/)
+[Link com conceitos úteis](https://medium.com/ez-devs/come%C3%A7ando-com-ionic-2-e-angular-2-b73ab1b1e6e4)
+[Link com passo a passo desde instalação](https://tableless.com.br/criando-uma-aplicacao-movel-com-ionic-2-e-angular-2-em-dez-passos/)
 
-	src > app > app.component.ts:
-		Pode mudar página inicial
-		Tem que declarar as páginas aqui dentro
-		Declarar também dentro de app.module.ts
+src > app > app.component.ts:
+	Pode mudar página inicial
+	Tem que declarar as páginas aqui dentro
+	Declarar também dentro de app.module.ts
 
-	`localhost:8010/ionic-lab` - _Para consultar até 3 emuladores diferentes_
+`localhost:8010/ionic-lab` - _Para consultar até 3 emuladores diferentes_
 
-	`ionic cordova run android` - _Executar no android conectado_
+`ionic cordova run android` - _Executar no android conectado_
