@@ -8,4 +8,5 @@ O servidor da aplicação será construído com o Node.js.  O Node.js foi planej
 
 Como IDE, usaremos o Visual Studio Code. O que na verdade é um editor que vem com suporte para a sintaxe do ES6, bem como suporte a TypeScript. O Visual Studio Code é gratuito e funciona em macOS, Windows e Linux.
 
-## Fluxo de Desenvolvimento
+## Arquitetura do Sistema
+O Projeto Get Promo é dividido em dois sistemas: a aplicação em si com o cliente e outro sistema no servidor. Como já vimos, a arquitetura central do sistema por completo é Cliente- Servidor. No entanto, o sistema na parte do cliente usa a arquitetura MVC e o sistema do servidor da aplicação usa a arquitetura Black Board.
