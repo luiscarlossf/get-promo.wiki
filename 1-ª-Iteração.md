@@ -4,6 +4,7 @@
 
 **Data de Término**: 29/11/2018
 
+                   |            |
 -------------------| ---------- |
 Número da iteração | 1          |
 Data de início	   | 24/11/2018 |
