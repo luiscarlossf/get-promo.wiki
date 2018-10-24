@@ -14,10 +14,10 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 
 Papel | Nome | Github |
 | :------------: | :-------------: | :--------------: |
-|**Desenvolvedor e Avaliador**  | Luis Carlos  | @luiscarlossf  |
-|**Desenvolvedor e Avaliador**  | Matheus Alves  | @MatheusAlves98 |
-|**Desenvolvedor e Avaliador**  | Victor Ramos  | @victrck |
-|**Desenvolvedor e Avaliador**  | Wesley Rafael  | @wesleyrf10 |
+|Desenvolvedor e Avaliador  | Luis Carlos  | @luiscarlossf  |
+|Desenvolvedor e Avaliador  | Matheus Alves  | @MatheusAlves98 |
+|Desenvolvedor e Avaliador  | Victor Ramos  | @victrck |
+|Desenvolvedor e Avaliador  | Wesley Rafael  | @wesleyrf10 |
 
 ## História Planejada
 Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  |
