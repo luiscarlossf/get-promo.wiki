@@ -1,17 +1,13 @@
 ## 1ª Iteração
-
-**Data de Início**: 24/11/2018
-
-**Data de Término**: 29/11/2018
 ## Informações básicas
 
 Descrição           | Valor      |
 :-------------------: | :----------: |
-Número da iteração  | 1          |
-Data de início	    | 24/11/2018 |
-Data de término	    | 29/11/2018 |
-Duração	            | 10 dias    |
-Pontos planejados   | 24         |
+**Número da iteração**  | 1          |
+**Data de início**	    | 24/11/2018 |
+**Data de término**	    | 29/11/2018 |
+**Duração	**            | 10 dias    |
+**Pontos planejados**   | 24         |
 
 ## Papéis
 
