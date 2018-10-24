@@ -50,13 +50,22 @@ Papel | Nome | Github |
 |Desenvolvedor e Avaliador  | Victor Ramos  | @victrck |
 |Desenvolvedor e Avaliador  | Wesley Rafael  | @wesleyrf10 |
 
-## História Planejada
+## Histórias Planejadas
+### Iteração Anterior
 Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  |
 :----: | :----------:  | :---------------------: | :-------------: |
 UC3  | 1           | 2 dias                | [Luis Carlos](http://github.com/luiscarlossf) |
 UC1  | 8           | 4 dias                |  [Matheus Alves](http://github.com/MatheusAlves98)| 
 UC2  | 4           | 3 dias                | [Victor Ramos](http://github.com/victrck) |
 UC4  | 11          | 6 dias                | [Wesley Rafael](http://github.com/wesleyrf10) |
+
+### História da iteração atual
+Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  |
+:----: | :----------:  | :---------------------: | :-------------: |
+ |            |                |  |
+ |            |                 | | 
+  |            |                | |
+ |          |                 |  |
 
 # 3ª Iteração
 ## Informações básicas
@@ -80,9 +89,19 @@ Papel | Nome | Github |
 |Desenvolvedor e Avaliador  | Wesley Rafael  | @wesleyrf10 |
 
 ## História Planejada
+
+### História da iteração anterior
 Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  |
 :----: | :----------:  | :---------------------: | :-------------: |
-UC3  | 1           | 2 dias                | [Luis Carlos](http://github.com/luiscarlossf) |
-UC1  | 8           | 4 dias                |  [Matheus Alves](http://github.com/MatheusAlves98)| 
-UC2  | 4           | 3 dias                | [Victor Ramos](http://github.com/victrck) |
-UC4  | 11          | 6 dias                | [Wesley Rafael](http://github.com/wesleyrf10) |
+ |            |                |  |
+ |            |                 | | 
+  |            |                | |
+ |          |                 |  |
+
+### História da iteração atual
+Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  |
+:----: | :----------:  | :---------------------: | :-------------: |
+ |            |                |  |
+ |            |                 | | 
+  |            |                | |
+ |          |                 |  |
