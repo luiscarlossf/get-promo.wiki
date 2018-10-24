@@ -95,10 +95,11 @@ Papel | Nome | Github |
 ### História da iteração anterior
 Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  |
 :----: | :----------:  | :---------------------: | :-------------: |
- |            |                |  |
- |            |                 | | 
-  |            |                | |
- |          |                 |  |
+UC11 |            |                | [Luis Carlos](http://github.com/luiscarlossf) |
+UC7 |            |                 | [Matheus Alves](http://github.com/MatheusAlves98)| 
+UC8  |            |                | [Victor Ramos](http://github.com/victrck) |
+UC13 |          |                 | [Wesley Rafael](http://github.com/wesleyrf10) |
+UC14 |          |                 | [Victor Ramos](http://github.com/victrck)  |
 
 ### História da iteração atual
 Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  |
