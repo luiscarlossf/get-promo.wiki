@@ -1,5 +1,6 @@
 ## 1ª Iteração
 Na primeira iteração vamos implementar os seguintes casos de uso:
+
 UC   | Story Point
 ---- | ------
 UC3  | 1
