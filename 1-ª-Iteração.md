@@ -13,9 +13,12 @@ Data de término	    | 29/11/2018 |
 Duração	            | 10 dias    |
 Pontos planejados   | 24         |
 
+## Papéis
 
-UC   | Story Point | Estimativa de Duração |  Responsável  |
----- | ----------  | --------------------- | ------------- |
+## História Planejada
+
+Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  |
+:----: | :----------:  | :---------------------: | :-------------: |
 UC3  | 1           | 2 dias                |  |
 UC1  | 8           | 4 dias                |  | 
 UC2  | 4           | 3 dias                |  |
