@@ -1,4 +1,4 @@
-## 1ª Iteração
+# 1ª Iteração
 ## Informações básicas
 
 Descrição           | Valor      |
@@ -29,6 +29,6 @@ UC4  | 11          | 6 dias                | [Wesley Rafael](http://github.com/w
 
 
 
-## 2ª Iteração
+### 2ª Iteração
 
-## 3ª Iteração
+### 3ª Iteração
