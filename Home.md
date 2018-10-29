@@ -11,7 +11,8 @@ Como IDE, usaremos o Visual Studio Code. O que na verdade é um editor que vem c
 ## Arquitetura do Sistema
 O Projeto Get Promo é dividido em dois sistemas: a aplicação em si com o cliente e outro sistema no servidor. Como já vimos, a arquitetura central do sistema por completo é Cliente- Servidor. No entanto, o sistema na parte do cliente usa a arquitetura MVC e o sistema do servidor da aplicação usa a arquitetura Black Board.
 
-##Referências
+## Referências
 [Documentação Ionic](https://ionicframework.com/docs/)
+
 [Documentação TypeScript](https://www.typescriptlang.org/docs/handbook/basic-types.html)
 
