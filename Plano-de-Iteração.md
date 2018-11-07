@@ -38,6 +38,7 @@ UC6  | 3          | 5 dias                | [Luis Carlos](http://github.com/luis
 ### O que foi feito?
 * Implementação da função de Logout (UC3 #13);
 * Criação das interfaces de Cadastro de Usuário (UC1 #11), Logout (UC3 #13), Login(UC2 #12) e Remoção de Usuário (UC6 #15);
+* Definição das classes básicas de usuários para interação com banco de dados (UC #14);
 * Integração do projeto com o Travis;
 * Criação do Diagrama de Classes.
 
