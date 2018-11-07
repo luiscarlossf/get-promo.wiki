@@ -3,6 +3,7 @@
 Data    | Versão | Descrição |  Autor    |
 :--------: | :----------: | :-------------------------------:| :-----------: |
 24/10/2018 | 1.0          |  Definição da 1ª iteração |  Luis Carlos |
+07/11/2018 | 1.1          |  Adição da retrospectiva da 1ª iteração |  Luis Carlos |
 
 
 ## Informações básicas
@@ -32,4 +33,23 @@ UC1  | 8           | 10 dias                |  [Matheus Alves](http://github.com
 UC2  | 4           | 7 dias                | [Victor Ramos](http://github.com/victrck) |
 UC4  | 11          | 15 dias                | [Wesley Rafael](http://github.com/wesleyrf10) e [Victor Ramos](http://github.com/victrck)|
 UC6  | 3          | 5 dias                | [Luis Carlos](http://github.com/luiscarlossf) |
+
+## Retrospectiva
+### O que foi feito?
+* Implementação da função de Logout (UC3 #13);
+* Criação das interfaces de Cadastro de Usuário (UC1 #11), Logout (UC3 #13), Login(UC2 #12) e Remoção de Usuário (UC6 #15);
+* Integração do projeto com o Travis;
+* Criação do Diagrama de Classes.
+
+### O que não foi feito?
+* Implementação das funções de Gerenciamento dos Dados do Usuário (UC4 #14), Login(UC2 #12), Remoção de Usuário (UC6 #15), Cadastro de Usuário (UC1 #11);
+
+### Dificuldades
+* Definição do servidor, no sentido de saber o seu funcionamento; 
+* Comunicação entre o grupo;
+* Definição da estrutura do banco de dados, consequentemente, as classes necessárias para implementação dos casos de usos (por exemplo, é preciso de uma classe Usuário, quais atributos necessita? Quais propriedades? Onde definir a classe?);
+* Não existia issues para nenhum dos problemas anteriores, daí junto com o problema de comunicação, ninguém sabia quem devia fazer e o quê. 
+
+
+
 
