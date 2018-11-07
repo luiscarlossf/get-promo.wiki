@@ -1,6 +1,9 @@
 # 1ª Iteração
-## Informações básicas
+## Histórico de revisões deste documento
+Data    | Versão | Descrição |  Autor    |
+:--------: | :----------: | :-------------------------------:| :-----------: |
 
+## Informações básicas
 Descrição           | Valor      |
 :-------------------: | :----------: |
 **Número da iteração**  | 1          |
