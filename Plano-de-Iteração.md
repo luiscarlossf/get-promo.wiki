@@ -76,12 +76,12 @@ Papel | Nome | Github |
 ## História Planejada
 Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  |
 :----: | :----------:  | :---------------------: | :-------------: |
- |   |          | [ ](http://github.com/) |
- |   |          | [ ](http://github.com/) |
- |   |          | [ ](http://github.com/) |
- |   |          | [ ](http://github.com/) |
- |   |          | [ ](http://github.com/) |
-UC3  | 1           | 4 dias                | [Luis Carlos](http://github.com/luiscarlossf) |
+UC11 |   |          | [ ](http://github.com/) |
+UC7 |   |          | [ ](http://github.com/) |
+UC10 |   |          | [ ](http://github.com/) |
+UC13 |   |          | [ ](http://github.com/) |
+#28 |   |          | [ ](http://github.com/) |
+#29 |   |          | [ ](http://github.com/) |
 UC1  | 8           | 10 dias                |  [Matheus Alves](http://github.com/MatheusAlves98)| 
 UC2  | 4           | 7 dias                | [Victor Ramos](http://github.com/victrck) |
 UC4  | 11          | 15 dias                | [Wesley Rafael](http://github.com/wesleyrf10) e [Victor Ramos](http://github.com/victrck)|
