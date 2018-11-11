@@ -89,7 +89,7 @@ Caso de Uso   | Pontos | Responsável  |
 [UC6](https://github.com/luiscarlossf/get-promo/issues/15)  | 3   | [Luis Carlos](http://github.com/luiscarlossf) |
 
 ## Melhoramento
-Para essa iteração, inserimos outras issues que não são diretamente casos de usos, como #28 e #29 para a criação de um servidor da aplicação e criação da tela principal da aplicação, respectivamente. Assim, resolvemos muitos dos problemas encontrados na primeira iteração. 
+Para essa iteração, inserimos outras issues que não são diretamente casos de usos, como [#28](https://github.com/luiscarlossf/get-promo/issues/28) e [#29](https://github.com/luiscarlossf/get-promo/issues/29) para a criação de um servidor da aplicação e criação da tela principal da aplicação, respectivamente. Assim, resolvemos muitos dos problemas encontrados na primeira iteração. 
 
 
 
