@@ -88,6 +88,10 @@ Caso de Uso   | Pontos | Responsável  |
 [UC4](https://github.com/luiscarlossf/get-promo/issues/14)  | 11 | [Wesley Rafael](http://github.com/wesleyrf10) e [Victor Ramos](http://github.com/victrck)|
 [UC6](https://github.com/luiscarlossf/get-promo/issues/15)  | 3   | [Luis Carlos](http://github.com/luiscarlossf) |
 
+## Melhoramento
+Para essa iteração, inserimos outras issues que não são diretamente casos de usos, como #28 e #29 para a criação de um servidor da aplicação e criação da tela principal da aplicação, respectivamente. Assim, resolvemos muitos dos problemas encontrados na primeira iteração. 
+
+
 
 
 
