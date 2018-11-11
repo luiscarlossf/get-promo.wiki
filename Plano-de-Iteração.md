@@ -5,6 +5,7 @@ Data    | Versão | Descrição |  Autor    |
 24/10/2018 | 1.0.0          |  Definição da 1ª iteração |  Luis Carlos |
 07/11/2018 | 1.0.1          |  Adição da retrospectiva da 1ª iteração |  Luis Carlos |
 09/11/2018 | 1.1.0          |  Definição inicial da 2ª iteração |  Luis Carlos |
+11/11/2018 | 1.1.0          |  Finalização do plano da 2ª iteração |  Luis Carlos |
 
 
 ## Informações básicas
@@ -61,7 +62,7 @@ Descrição           | Valor      |
 **Data de início**	    | 07/11/2018 |
 **Data de término**	    | 21/11/2018 |
 **Duração**            | 15 dias    |
-**Pontos planejados**   |          |
+**Pontos planejados**   | 83 pontos  |
 
 ## Papéis
 Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (**Done**). No entanto, um integrante não pode revisar o código implementado por ele mesmo. 
