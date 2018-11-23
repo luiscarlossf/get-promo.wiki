@@ -104,7 +104,7 @@ Para essa iteração, inserimos outras issues que não são diretamente casos de
 
 ### O que não foi feito?
 * Wesley: Implementação das telas de Gerenciamento de Dados de Usuário (UC4) e de Solicitação da Mudança de Permissão (UC10);
-* Victor: Cadastro de Interesses(UC13), primeiramente foi decidido fazer um cadastro de interesse de acordo com categorias já pré definidas, mas devido ao tempo iremos implementar somente o cadastro de categorias(ou interesses);
+* Victor: Cadastro de Interesses(UC13), primeiramente foi decidido fazer um cadastro de interesse de acordo com categorias já pré definidas, mas devido ao tempo iremos implementar somente o cadastro de categorias(ou interesses). Essas mudanças e a falta de comunicação da equipe ocasionou o atraso na conclusão do caso de uso;
 
 ### Dificuldades
 * Falta de conhecimento de JavaScript e do módulo Sequelize do NodeJS;
