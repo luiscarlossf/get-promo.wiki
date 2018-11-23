@@ -94,12 +94,12 @@ Para essa iteração, inserimos outras issues que não são diretamente casos de
 ## Retrospectiva
 ### O que foi feito?
 * Na parte do servidor, foram implementadas as funcionalidades necessárias para:
-* * UC1 - Cadastro de Usuário (issue #11), incluindo seus fluxos principal e alternativo (checar email e apelido repetidos);
-* * UC4 - Gerenciamento de Dados do Usuário (issue #14), com a função de atualizar os dados (senha, email,apelido, categorias favoritas etc.) do usuário com exceção da foto (ainda há indecisão de como lidar com imagens);
-* * UC7 - Cadastro de Anúncio (issue #18). O servidor recebe requisições para cadastrar um anúncio. O fluxo alternativo também foi implementado no servidor (uma mensagem é devolvida se o anúncio for duplicado);
-* * UC13 - Cadastro de Itens de Interesse (issue #23). O servidor é capaz de receber e executar requisições para cadastrar categorias de produtos no banco de dados;
-* * UC2 - Login (issue #12). O servidor recebe email e senha do usuário e é capaz de devolver como resposta os dados do usuário, se tudo estiver correto, ou devolver mensagens de erro (senha incorreta, email não cadastrado).
-* * Outras funcionalidades implementadas: Devolver anúncios de uma categoria específica, aplicação de uma senha na hash ao cadastrar e verificação por hash ao fazer login;
+  * UC1 - Cadastro de Usuário (issue #11), incluindo seus fluxos principal e alternativo (checar email e apelido repetidos);
+  * UC4 - Gerenciamento de Dados do Usuário (issue #14), com a função de atualizar os dados (senha, email,apelido, categorias favoritas etc.) do usuário com exceção da foto (ainda há indecisão de como lidar com imagens);
+  * UC7 - Cadastro de Anúncio (issue #18). O servidor recebe requisições para cadastrar um anúncio. O fluxo alternativo também foi implementado no servidor (uma mensagem é devolvida se o anúncio for duplicado);
+  * UC13 - Cadastro de Itens de Interesse (issue #23). O servidor é capaz de receber e executar requisições para cadastrar categorias de produtos no banco de dados;
+  * UC2 - Login (issue #12). O servidor recebe email e senha do usuário e é capaz de devolver como resposta os dados do usuário, se tudo estiver correto, ou devolver mensagens de erro (senha incorreta, email não cadastrado).
+  * Outras funcionalidades implementadas: Devolver anúncios de uma categoria específica, aplicação de uma senha na hash ao cadastrar e verificação por hash ao fazer login;
 * Diagrama de fluxo de telas do aplicativo;
 
 ### O que não foi feito?
