@@ -140,6 +140,7 @@ Caso de Uso   | Pontos | Responsável  |
 [UC4](https://github.com/luiscarlossf/get-promo/issues/14)  | 11 | [Wesley Rafael](http://github.com/wesleyrf10) |
 [UC8](https://github.com/luiscarlossf/get-promo/issues/19)  | -- | [--]() |
 [UC12](https://github.com/luiscarlossf/get-promo/issues/22)  | -- | [--]() |
+[UC13](https://github.com/luiscarlossf/get-promo/issues/23)  | 6 | [Victor Ramos](https://github.com/victrck) |
 [UC14](https://github.com/luiscarlossf/get-promo/issues/24)  | -- | [--]() |
 
 
