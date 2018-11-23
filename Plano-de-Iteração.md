@@ -1,4 +1,3 @@
-# 1ª Iteração
 ## Histórico de revisões deste documento
 Data    | Versão | Descrição |  Autor    |
 :--------: | :----------: | :-------------------------------:| :-----------: |
@@ -7,6 +6,7 @@ Data    | Versão | Descrição |  Autor    |
 09/11/2018 | 1.1.0          |  Definição inicial da 2ª iteração |  Luis Carlos |
 11/11/2018 | 1.1.0          |  Finalização do plano da 2ª iteração |  Luis Carlos |
 
+# 1ª Iteração
 
 ## Informações básicas
 Descrição           | Valor      |
