@@ -105,10 +105,12 @@ Para essa iteração, inserimos outras issues que não são diretamente casos de
 ### O que não foi feito?
 * Wesley: Implementação das telas de Gerenciamento de Dados de Usuário (UC4) e de Solicitação da Mudança de Permissão (UC10);
 * Victor: Cadastro de Interesses(UC13), primeiramente foi decidido fazer um cadastro de interesse de acordo com categorias já pré definidas, mas devido ao tempo iremos implementar somente o cadastro de categorias(ou interesses). Essas mudanças e a falta de comunicação da equipe ocasionou o atraso na conclusão do caso de uso;
+* Matheus: Integração da tela inicial com o bd e merge com o dev.
 
 ### Dificuldades
 * Falta de conhecimento de JavaScript e do módulo Sequelize do NodeJS;
 * Devido ao tempo, o caso de uso UC13 - Cadastro de Itens de Interesse foi simplificado. Agora não terão mais subdivisões em cada categoria, apenas categorias simples.
+* Aconteceu o problema no merge com o dev do uc1 e uc11 por conta de um erro que aparecia sempre que eu(matheus) tentava rodar o projeto a 1 vez, mas sem fazer nenhuma mudança ele funcionava normalmente depois de uma atualização. Não sei se é bug ou eu estou fazendo algo errado.
 
 # 3ª Iteração
 ## Informações básicas
