@@ -91,7 +91,52 @@ Caso de Uso   | Pontos | Responsável  |
 ## Melhoramento
 Para essa iteração, inserimos outras issues que não são diretamente casos de usos, como [#28](https://github.com/luiscarlossf/get-promo/issues/28) e [#29](https://github.com/luiscarlossf/get-promo/issues/29) para a criação de um servidor da aplicação e criação da tela principal da aplicação, respectivamente. Assim, resolvemos muitos dos problemas encontrados na primeira iteração. 
 
+## Retrospectiva
+### O que foi feito?
+* Na parte do servidor, foram implementadas as funcionalidades necessárias para:
+* * UC1 - Cadastro de Usuário (issue #11), incluindo seus fluxos principal e alternativo (checar email e apelido repetidos);
+* * UC4 - Gerenciamento de Dados do Usuário (issue #14), com a função de atualizar os dados (senha, email,apelido, categorias favoritas etc.) do usuário com exceção da foto (ainda há indecisão de como lidar com imagens);
+* * UC7 - Cadastro de Anúncio (issue #18). O servidor recebe requisições para cadastrar um anúncio. O fluxo alternativo também foi implementado no servidor (uma mensagem é devolvida se o anúncio for duplicado);
+* * UC13 - Cadastro de Itens de Interesse (issue #23). O servidor é capaz de receber e executar requisições para cadastrar categorias de produtos no banco de dados;
+* * UC2 - Login (issue #12). O servidor recebe email e senha do usuário e é capaz de devolver como resposta os dados do usuário, se tudo estiver correto, ou devolver mensagens de erro (senha incorreta, email não cadastrado).
+* * Outras funcionalidades implementadas: Devolver anúncios de uma categoria específica, aplicação de uma senha na hash ao cadastrar e verificação por hash ao fazer login;
+* Diagrama de fluxo de telas do aplicativo;
 
+### O que não foi feito?
+* Wesley: Implementação das telas de Gerenciamento de Dados de Usuário (UC4) e de Solicitação da Mudança de Permissão (UC10);
 
+### Dificuldades
+* Falta de conhecimento de JavaScript e do módulo Sequelize do NodeJS;
+* Devido ao tempo, o caso de uso UC13 - Cadastro de Itens de Interesse foi simplificado. Agora não terão mais subdivisões em cada categoria, apenas categorias simples.
+
+# 3ª Iteração
+## Informações básicas
+Descrição           | Valor      |
+:-------------------: | :----------: |
+**Número da iteração**  | 3          |
+**Data de início**	    | 23/11/2018 |
+**Data de término**	    | 05/11/2018 |
+**Duração**            | 11 dias    |
+**Pontos planejados**   | -- pontos  |
+
+## Papéis
+Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (**Done**). No entanto, um integrante não pode revisar o código implementado por ele mesmo. 
+
+Papel | Nome | Github |
+| :------------: | :-------------: | :--------------: |
+|Desenvolvedor e Avaliador  | Luis Carlos  | @luiscarlossf  |
+|Desenvolvedor e Avaliador  | Matheus Alves  | @MatheusAlves98 |
+|Desenvolvedor e Avaliador  | Victor Ramos  | @victrck |
+|Desenvolvedor e Avaliador  | Wesley Rafael  | @wesleyrf10 |
+
+## História Planejada
+Caso de Uso   | Pontos | Responsável  |
+:----: | :----------:  |:-------------: |
+[UC10](https://github.com/luiscarlossf/get-promo/issues/21) |  3 | [ Wesley Rafael](http://github.com/wesleyrf10) |
+[#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) |
+[UC4](https://github.com/luiscarlossf/get-promo/issues/14)  | 11 | [Wesley Rafael](http://github.com/wesleyrf10) |
+[UC8](https://github.com/luiscarlossf/get-promo/issues/19)  | -- | [--]() |
+[UC12](https://github.com/luiscarlossf/get-promo/issues/22)  | -- | [--]() |
+[UC14](https://github.com/luiscarlossf/get-promo/issues/24)  | -- | [--]() |
 
 
