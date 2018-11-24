@@ -5,6 +5,7 @@ Data    | Versão | Descrição |  Autor    |
 07/11/2018 | 1.0.1          |  Adição da retrospectiva da 1ª iteração |  Luis Carlos |
 09/11/2018 | 1.1.0          |  Definição inicial da 2ª iteração |  Luis Carlos |
 11/11/2018 | 1.1.0          |  Finalização do plano da 2ª iteração |  Luis Carlos |
+22/11/2018 | 1.1.1          |  Adição de retrospectiva da 2ª iteração |  Wesley, Victor, Matheus |
 
 # 1ª Iteração
 
