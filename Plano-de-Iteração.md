@@ -68,10 +68,10 @@ Descrição           | Valor      |
 **Duração**            | 15 dias    |
 **Pontos planejados**   | 83 pontos  |
 
-- [ ] Mercury
-- [x] Venus
-- [x] Earth (Orbit/Moon)
-- [x] Mars
+- [ ] 
+- [x] 
+- [x] 
+- [x] 
 - [ ] Jupiter
 - [ ] Saturn
 - [ ] Uranus
