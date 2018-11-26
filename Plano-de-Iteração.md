@@ -6,6 +6,8 @@ Data    | Versão | Descrição |  Autor    |
 09/11/2018 | 1.1.0          |  Definição inicial da 2ª iteração |  Luis Carlos |
 11/11/2018 | 1.1.0          |  Finalização do plano da 2ª iteração |  Luis Carlos |
 22/11/2018 | 1.1.1          |  Adição de retrospectiva da 2ª iteração |  Wesley, Victor, Matheus |
+22/11/2018 | 1.1.1          |  Definição da 3ª iteração |  Wesley |
+26/11/2018 | 1.1.1          |  Atualização da retrospectiva da 2ª iteração |  Luis Carlos |
 
 # 1ª Iteração
 
@@ -107,11 +109,13 @@ Para essa iteração, inserimos outras issues que não são diretamente casos de
 * Wesley: Implementação das telas de Gerenciamento de Dados de Usuário (UC4) e de Solicitação da Mudança de Permissão (UC10);
 * Victor: Cadastro de Interesses(UC13), primeiramente foi decidido fazer um cadastro de interesse de acordo com categorias já pré definidas, mas devido ao tempo iremos implementar somente o cadastro de categorias(ou interesses). Essas mudanças e a falta de comunicação da equipe ocasionou o atraso na conclusão do caso de uso;
 * Matheus: Integração da tela inicial com o bd e merge com o dev.
+* Luis: Finalização da [UC7](https://github.com/luiscarlossf/get-promo/issues/18)
 
 ### Dificuldades
 * Falta de conhecimento de JavaScript e do módulo Sequelize do NodeJS;
 * Devido ao tempo, o caso de uso UC13 - Cadastro de Itens de Interesse foi simplificado. Agora não terão mais subdivisões em cada categoria, apenas categorias simples.
 * Aconteceu o problema no merge com o dev do uc1 e uc11 por conta de um erro que aparecia sempre que eu(matheus) tentava rodar o projeto a 1 vez, mas sem fazer nenhuma mudança ele funcionava normalmente depois de uma atualização. Não sei se é bug ou eu estou fazendo algo errado.
+* Falta de conhecimento com manipulação do Google Maps
 
 # 3ª Iteração
 ## Informações básicas
@@ -139,9 +143,10 @@ Caso de Uso   | Pontos | Responsável  |
 [UC10](https://github.com/luiscarlossf/get-promo/issues/21) |  3 | [ Wesley Rafael](http://github.com/wesleyrf10) |
 [#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) |
 [UC4](https://github.com/luiscarlossf/get-promo/issues/14)  | 11 | [Wesley Rafael](http://github.com/wesleyrf10) |
-[UC8](https://github.com/luiscarlossf/get-promo/issues/19)  | -- | [--]() |
-[UC12](https://github.com/luiscarlossf/get-promo/issues/22)  | -- | [--]() |
+[UC8](https://github.com/luiscarlossf/get-promo/issues/19)  | 15 | [--]() |
+[UC12](https://github.com/luiscarlossf/get-promo/issues/22)  | 17 | [--]() |
 [UC13](https://github.com/luiscarlossf/get-promo/issues/23)  | 6 | [Victor Ramos](https://github.com/victrck) |
-[UC14](https://github.com/luiscarlossf/get-promo/issues/24)  | -- | [--]() |
+[UC14](https://github.com/luiscarlossf/get-promo/issues/24)  | 15 | [--]() |
+[UC7](https://github.com/luiscarlossf/get-promo/issues/18) |  9 | [ Luis Carlos ](http://github.com/luiscarlossf) |
 
 
