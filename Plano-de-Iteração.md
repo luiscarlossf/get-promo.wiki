@@ -34,11 +34,11 @@ Papel | Nome | Github |
 ## História Planejada
 Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  | Finalizada? |
 :----: | :----------:  | :---------------------: | :-------------: | :---: |
-UC3  | 1           | 4 dias                | [Luis Carlos](http://github.com/luiscarlossf) | [x] # [checkbox:checked] |
-UC1  | 8           | 10 dias                |  [Matheus Alves](http://github.com/MatheusAlves98)| - [] |
-UC2  | 4           | 7 dias                | [Victor Ramos](http://github.com/victrck) | - [] |
+UC3  | 1           | 4 dias                | [Luis Carlos](http://github.com/luiscarlossf) | [x] ok |
+UC1  | 8           | 10 dias                |  [Matheus Alves](http://github.com/MatheusAlves98)| - [] - |
+UC2  | 4           | 7 dias                | [Victor Ramos](http://github.com/victrck) | - [] - |
 UC4  | 11          | 15 dias                | [Wesley Rafael](http://github.com/wesleyrf10) e [Victor Ramos](http://github.com/victrck)| - [] |
-UC6  | 3          | 5 dias                | [Luis Carlos](http://github.com/luiscarlossf) | - [] |
+UC6  | 3          | 5 dias                | [Luis Carlos](http://github.com/luiscarlossf) | - [] - |
 
 ## Retrospectiva
 ### O que foi feito?
