@@ -7,7 +7,8 @@ Data    | Versão | Descrição |  Autor    |
 11/11/2018 | 1.1.0          |  Finalização do plano da 2ª iteração |  Luis Carlos |
 22/11/2018 | 1.1.1          |  Adição de retrospectiva da 2ª iteração |  Wesley, Victor, Matheus |
 22/11/2018 | 1.1.1          |  Definição da 3ª iteração |  Wesley |
-26/11/2018 | 1.1.2          |  Atualização da retrospectiva da 2ª iteração |  Luis Carlos |
+26/11/2018 | 1.1.2          |  Mudanças das tabelas |  Luis Carlos |
+26/11/2018 | 1.1.3          |  Atualização da retrospectiva da 2ª iteração |  Luis Carlos |
 
 # 1ª Iteração
 
@@ -31,13 +32,13 @@ Papel | Nome | Github |
 |Desenvolvedor e Avaliador  | Wesley Rafael  | @wesleyrf10 |
 
 ## História Planejada
-Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  |
-:----: | :----------:  | :---------------------: | :-------------: |
-UC3  | 1           | 4 dias                | [Luis Carlos](http://github.com/luiscarlossf) |
-UC1  | 8           | 10 dias                |  [Matheus Alves](http://github.com/MatheusAlves98)| 
-UC2  | 4           | 7 dias                | [Victor Ramos](http://github.com/victrck) |
-UC4  | 11          | 15 dias                | [Wesley Rafael](http://github.com/wesleyrf10) e [Victor Ramos](http://github.com/victrck)|
-UC6  | 3          | 5 dias                | [Luis Carlos](http://github.com/luiscarlossf) |
+Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  | Finalizada? |
+:----: | :----------:  | :---------------------: | :-------------: | :---: |
+UC3  | 1           | 4 dias                | [Luis Carlos](http://github.com/luiscarlossf) | [x] |
+UC1  | 8           | 10 dias                |  [Matheus Alves](http://github.com/MatheusAlves98)| [] |
+UC2  | 4           | 7 dias                | [Victor Ramos](http://github.com/victrck) | [] |
+UC4  | 11          | 15 dias                | [Wesley Rafael](http://github.com/wesleyrf10) e [Victor Ramos](http://github.com/victrck)| [] |
+UC6  | 3          | 5 dias                | [Luis Carlos](http://github.com/luiscarlossf) | [] |
 
 ## Retrospectiva
 ### O que foi feito?
@@ -78,18 +79,18 @@ Papel | Nome | Github |
 |Desenvolvedor e Avaliador  | Wesley Rafael  | @wesleyrf10 |
 
 ## História Planejada
-Caso de Uso   | Pontos | Responsável  |
-:----: | :----------:  |:-------------: |
-[UC11](https://github.com/luiscarlossf/get-promo/issues/16) | 11 | [Matheus Alves ](http://github.com/MatheusAlves98) |
-[UC7](https://github.com/luiscarlossf/get-promo/issues/18) |  9 | [ Luis Carlos ](http://github.com/luiscarlossf) |
-[UC10](https://github.com/luiscarlossf/get-promo/issues/21) |  3 | [ Wesley Rafael](http://github.com/wesleyrf10) |
-[UC13](https://github.com/luiscarlossf/get-promo/issues/23) | 6  | [Victor Ramos](http://github.com/victrck) |
-[#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) |
-[#29](https://github.com/luiscarlossf/get-promo/issues/29) | 8  | [Matheus Alves ](http://github.com/MatheusAlves98)|
-[UC1](https://github.com/luiscarlossf/get-promo/issues/11)  | 8 |  [Matheus Alves](http://github.com/MatheusAlves98)| 
-[UC2](https://github.com/luiscarlossf/get-promo/issues/12)  | 4  | [Victor Ramos](http://github.com/victrck) |
-[UC4](https://github.com/luiscarlossf/get-promo/issues/14)  | 11 | [Wesley Rafael](http://github.com/wesleyrf10) e [Victor Ramos](http://github.com/victrck)|
-[UC6](https://github.com/luiscarlossf/get-promo/issues/15)  | 3   | [Luis Carlos](http://github.com/luiscarlossf) |
+Caso de Uso   | Pontos | Responsável  | Finalizada? |
+:----: | :----------:  |:-------------: |  :---: |
+[UC11](https://github.com/luiscarlossf/get-promo/issues/16) | 11 | [Matheus Alves ](http://github.com/MatheusAlves98) | [] |
+[UC7](https://github.com/luiscarlossf/get-promo/issues/18) |  9 | [ Luis Carlos ](http://github.com/luiscarlossf) | [] |
+[UC10](https://github.com/luiscarlossf/get-promo/issues/21) |  3 | [ Wesley Rafael](http://github.com/wesleyrf10) | [] |
+[UC13](https://github.com/luiscarlossf/get-promo/issues/23) | 6  | [Victor Ramos](http://github.com/victrck) | [] |
+[#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) | [] |
+[#29](https://github.com/luiscarlossf/get-promo/issues/29) | 8  | [Matheus Alves ](http://github.com/MatheusAlves98)| [] |
+[UC1](https://github.com/luiscarlossf/get-promo/issues/11)  | 8 |  [Matheus Alves](http://github.com/MatheusAlves98)| [] | 
+[UC2](https://github.com/luiscarlossf/get-promo/issues/12)  | 4  | [Victor Ramos](http://github.com/victrck) | [x] |
+[UC4](https://github.com/luiscarlossf/get-promo/issues/14)  | 11 | [Wesley Rafael](http://github.com/wesleyrf10) e [Victor Ramos](http://github.com/victrck)| [] |
+[UC6](https://github.com/luiscarlossf/get-promo/issues/15)  | 3   | [Luis Carlos](http://github.com/luiscarlossf) | [x] |
 
 ## Melhoramento
 Para essa iteração, inserimos outras issues que não são diretamente casos de usos, como [#28](https://github.com/luiscarlossf/get-promo/issues/28) e [#29](https://github.com/luiscarlossf/get-promo/issues/29) para a criação de um servidor da aplicação e criação da tela principal da aplicação, respectivamente. Assim, resolvemos muitos dos problemas encontrados na primeira iteração. 
@@ -138,15 +139,15 @@ Papel | Nome | Github |
 |Desenvolvedor e Avaliador  | Wesley Rafael  | @wesleyrf10 |
 
 ## História Planejada
-Caso de Uso   | Pontos | Responsável  |
-:----: | :----------:  |:-------------: |
-[UC10](https://github.com/luiscarlossf/get-promo/issues/21) |  3 | [ Wesley Rafael](http://github.com/wesleyrf10) |
-[#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) |
-[UC4](https://github.com/luiscarlossf/get-promo/issues/14)  | 11 | [Wesley Rafael](http://github.com/wesleyrf10) |
-[UC8](https://github.com/luiscarlossf/get-promo/issues/19)  | 15 | [--]() |
-[UC12](https://github.com/luiscarlossf/get-promo/issues/22)  | 17 | [--]() |
-[UC13](https://github.com/luiscarlossf/get-promo/issues/23)  | 6 | [Victor Ramos](https://github.com/victrck) |
-[UC14](https://github.com/luiscarlossf/get-promo/issues/24)  | 15 | [--]() |
-[UC7](https://github.com/luiscarlossf/get-promo/issues/18) |  9 | [ Luis Carlos ](http://github.com/luiscarlossf) |
+Caso de Uso   | Pontos | Responsável  | Finalizada? |
+:----: | :----------:  |:-------------: |  :---: |
+[UC10](https://github.com/luiscarlossf/get-promo/issues/21) |  3 | [ Wesley Rafael](http://github.com/wesleyrf10) | [] |
+[#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) | [] |
+[UC4](https://github.com/luiscarlossf/get-promo/issues/14)  | 11 | [Wesley Rafael](http://github.com/wesleyrf10) | [] |
+[UC8](https://github.com/luiscarlossf/get-promo/issues/19)  | 15 | [--]() | [] |
+[UC12](https://github.com/luiscarlossf/get-promo/issues/22)  | 17 | [--]() | [] |
+[UC13](https://github.com/luiscarlossf/get-promo/issues/23)  | 6 | [Victor Ramos](https://github.com/victrck) | [] |
+[UC14](https://github.com/luiscarlossf/get-promo/issues/24)  | 15 | [--]() | [] |
+[UC7](https://github.com/luiscarlossf/get-promo/issues/18) |  9 | [ Luis Carlos ](http://github.com/luiscarlossf) | [] |
 
 
