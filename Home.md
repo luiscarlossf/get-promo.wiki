@@ -19,3 +19,6 @@ O Projeto Get Promo é dividido em dois sistemas: a aplicação em si com o clie
 
 [Documentação TypeScript](https://www.typescriptlang.org/docs/handbook/basic-types.html)
 
+[Documentação Angular](https://angular.io/docs)
+
+
