@@ -85,7 +85,7 @@ Caso de Uso   | Pontos | Responsável  | Finalizada? |
 [UC7](https://github.com/luiscarlossf/get-promo/issues/18) |  9 | [ Luis Carlos ](http://github.com/luiscarlossf) | <ul><li>[ ] - </li></ul> |
 [UC10](https://github.com/luiscarlossf/get-promo/issues/21) |  3 | [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
 [UC13](https://github.com/luiscarlossf/get-promo/issues/23) | 6  | [Victor Ramos](http://github.com/victrck) | <ul><li>[ ] - </li></ul> |
-[#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
+[#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[x] ok </li></ul> |
 [#29](https://github.com/luiscarlossf/get-promo/issues/29) | 8  | [Matheus Alves ](http://github.com/MatheusAlves98)| <ul><li>[ ] - </li></ul> |
 [UC1](https://github.com/luiscarlossf/get-promo/issues/11)  | 8 |  [Matheus Alves](http://github.com/MatheusAlves98)| <ul><li>[ ] - </li></ul> | 
 [UC2](https://github.com/luiscarlossf/get-promo/issues/12)  | 4  | [Victor Ramos](http://github.com/victrck) | <ul><li>[x] ok </li></ul> |
