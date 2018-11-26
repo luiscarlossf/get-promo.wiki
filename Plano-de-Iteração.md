@@ -7,7 +7,7 @@ Data    | Versão | Descrição |  Autor    |
 11/11/2018 | 1.1.0          |  Finalização do plano da 2ª iteração |  Luis Carlos |
 22/11/2018 | 1.1.1          |  Adição de retrospectiva da 2ª iteração |  Wesley, Victor, Matheus |
 22/11/2018 | 1.1.1          |  Definição da 3ª iteração |  Wesley |
-26/11/2018 | 1.1.1          |  Atualização da retrospectiva da 2ª iteração |  Luis Carlos |
+26/11/2018 | 1.1.2          |  Atualização da retrospectiva da 2ª iteração |  Luis Carlos |
 
 # 1ª Iteração
 
