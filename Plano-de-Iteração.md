@@ -148,6 +148,6 @@ Caso de Uso   | Pontos | Responsável  | Finalizada? |
 [UC12](https://github.com/luiscarlossf/get-promo/issues/22)  | 17 | [--]() | <ul><li>[ ] - </li></ul> |
 [UC13](https://github.com/luiscarlossf/get-promo/issues/23)  | 6 | [Victor Ramos](https://github.com/victrck) | <ul><li>[ ] - </li></ul> |
 [UC14](https://github.com/luiscarlossf/get-promo/issues/24)  | 15 | [--]() | <ul><li>[ ] - </li></ul> |
-[UC7](https://github.com/luiscarlossf/get-promo/issues/18) |  9 | [ Luis Carlos ](http://github.com/luiscarlossf) | <ul><li>[ ] - </li></ul> |
+[UC7](https://github.com/luiscarlossf/get-promo/issues/18) |  15 | [ Luis Carlos ](http://github.com/luiscarlossf) | <ul><li>[ ] - </li></ul> |
 
 
