@@ -34,7 +34,7 @@ Papel | Nome | Github |
 ## História Planejada
 Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  | Finalizada? |
 :----: | :----------:  | :---------------------: | :-------------: | :---: |
-UC3  | 1           | 4 dias                | [Luis Carlos](http://github.com/luiscarlossf) | - [x] |
+UC3  | 1           | 4 dias                | [Luis Carlos](http://github.com/luiscarlossf) | [checkbox:checked] |
 UC1  | 8           | 10 dias                |  [Matheus Alves](http://github.com/MatheusAlves98)| - [] |
 UC2  | 4           | 7 dias                | [Victor Ramos](http://github.com/victrck) | - [] |
 UC4  | 11          | 15 dias                | [Wesley Rafael](http://github.com/wesleyrf10) e [Victor Ramos](http://github.com/victrck)| - [] |
@@ -67,16 +67,6 @@ Descrição           | Valor      |
 **Data de término**	    | 21/11/2018 |
 **Duração**            | 15 dias    |
 **Pontos planejados**   | 83 pontos  |
-
-- [ ] 
-- [x] 
-- [x] 
-- [x] 
-- [ ] Jupiter
-- [ ] Saturn
-- [ ] Uranus
-- [ ] Neptune
-- [ ] Comet Haley
 
 ## Papéis
 Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (**Done**). No entanto, um integrante não pode revisar o código implementado por ele mesmo. 
