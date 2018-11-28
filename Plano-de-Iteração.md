@@ -142,7 +142,7 @@ Papel | Nome | Github |
 Caso de Uso   | Pontos | Responsável  | Finalizada? |
 :----: | :----------:  |:-------------: |  :---: |
 [UC10](https://github.com/luiscarlossf/get-promo/issues/21) |  3 | [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
-[#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
+[#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[x] ok - </li></ul> |
 [UC4](https://github.com/luiscarlossf/get-promo/issues/14)  | 11 | [Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
 [UC8](https://github.com/luiscarlossf/get-promo/issues/19)  | 15 | [--]() | <ul><li>[ ] - </li></ul> |
 [UC12](https://github.com/luiscarlossf/get-promo/issues/22)  | 17 | [--]() | <ul><li>[ ] - </li></ul> |
