@@ -32,13 +32,13 @@ Papel | Nome | Github |
 |Desenvolvedor e Avaliador  | Wesley Rafael  | @wesleyrf10 |
 
 ## História Planejada
-Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  | Finalizada? |
-:----: | :----------:  | :---------------------: | :-------------: | :-------: |
-UC3  | 1           | 4 dias                | [Luis Carlos](http://github.com/luiscarlossf) | <ul><li>[x] ok </li></ul>|
-UC1  | 8           | 10 dias                |  [Matheus Alves](http://github.com/MatheusAlves98)| <ul><li>[ ] - </li></ul>|
-UC2  | 4           | 7 dias                | [Victor Ramos](http://github.com/victrck) | <ul><li>[ ] - </li></ul> |
-UC4  | 11          | 15 dias                | [Wesley Rafael](http://github.com/wesleyrf10) e [Victor Ramos](http://github.com/victrck)| <ul><li>[ ] - </li></ul> |
-UC6  | 3          | 5 dias                | [Luis Carlos](http://github.com/luiscarlossf) | <ul><li>[ ] - </li></ul> |
+Iteração| Caso de Uso   | Pontos | Estimativa de Duração |  Responsável  | Finalizada? |
+:---------: | :----: | :----------:  | :---------------------: | :-------------: | :-------: |
+1ª Iteração | UC3  | 1           | 4 dias                | [Luis Carlos](http://github.com/luiscarlossf) | <ul><li>[x] ok </li></ul>|
+1ª Iteração  | UC1  | 8           | 10 dias                |  [Matheus Alves](http://github.com/MatheusAlves98)| <ul><li>[ ] - </li></ul>|
+1ª Iteração  | UC2  | 4           | 7 dias                | [Victor Ramos](http://github.com/victrck) | <ul><li>[ ] - </li></ul> |
+1ª Iteração  | UC4  | 11          | 15 dias                | [Wesley Rafael](http://github.com/wesleyrf10) e [Victor Ramos](http://github.com/victrck)| <ul><li>[ ] - </li></ul> |
+1ª Iteração  | UC6  | 3          | 5 dias                | [Luis Carlos](http://github.com/luiscarlossf) | <ul><li>[ ] - </li></ul> |
 
 ## Retrospectiva
 ### O que foi feito?
@@ -66,7 +66,7 @@ Descrição           | Valor      |
 **Data de início**	    | 07/11/2018 |
 **Data de término**	    | 21/11/2018 |
 **Duração**            | 15 dias    |
-**Pontos planejados**   | 83 pontos  |
+**Pontos planejados**   | 89 pontos  |
 
 ## Papéis
 Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (**Done**). No entanto, um integrante não pode revisar o código implementado por ele mesmo. 
@@ -79,18 +79,18 @@ Papel | Nome | Github |
 |Desenvolvedor e Avaliador  | Wesley Rafael  | @wesleyrf10 |
 
 ## História Planejada
-Caso de Uso   | Pontos | Responsável  | Finalizada? |
-:----: | :----------:  |:-------------: |  :------------: |
-[UC11](https://github.com/luiscarlossf/get-promo/issues/16) | 11 | [Matheus Alves ](http://github.com/MatheusAlves98) | <ul><li>[ ] - </li></ul> |
-[UC7](https://github.com/luiscarlossf/get-promo/issues/18) |  9 | [ Luis Carlos ](http://github.com/luiscarlossf) | <ul><li>[ ] - </li></ul> |
-[UC10](https://github.com/luiscarlossf/get-promo/issues/21) |  3 | [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
-[UC13](https://github.com/luiscarlossf/get-promo/issues/23) | 6  | [Victor Ramos](http://github.com/victrck) | <ul><li>[ ] - </li></ul> |
-[#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[x] ok </li></ul> |
-[#29](https://github.com/luiscarlossf/get-promo/issues/29) | 8  | [Matheus Alves ](http://github.com/MatheusAlves98)| <ul><li>[ ] - </li></ul> |
-[UC1](https://github.com/luiscarlossf/get-promo/issues/11)  | 8 |  [Matheus Alves](http://github.com/MatheusAlves98)| <ul><li>[x] ok </li></ul> | 
-[UC2](https://github.com/luiscarlossf/get-promo/issues/12)  | 4  | [Victor Ramos](http://github.com/victrck) | <ul><li>[x] ok </li></ul> |
-[UC4](https://github.com/luiscarlossf/get-promo/issues/14)  | 11 | [Wesley Rafael](http://github.com/wesleyrf10) e [Victor Ramos](http://github.com/victrck)| <ul><li>[ ] - </li></ul> |
-[UC6](https://github.com/luiscarlossf/get-promo/issues/15)  | 3   | [Luis Carlos](http://github.com/luiscarlossf) | <ul><li>[x] ok </li></ul> |
+Iteração | Caso de Uso   | Pontos anteriores| Novos pontos | Responsável  | Finalizada? |
+:----------: | :----: | :----------:  | :----------:  |:-------------: |  :------------: |
+2ª Iteração | [UC11](https://github.com/luiscarlossf/get-promo/issues/16) | - | 11 | [Matheus Alves ](http://github.com/MatheusAlves98) | <ul><li>[ ] - </li></ul> |
+2ª Iteração | [UC7](https://github.com/luiscarlossf/get-promo/issues/18) | - |  9 | [ Luis Carlos ](http://github.com/luiscarlossf) | <ul><li>[ ] - </li></ul> |
+2ª Iteração | [UC10](https://github.com/luiscarlossf/get-promo/issues/21) | - |  3 | [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
+2ª Iteração | [UC13](https://github.com/luiscarlossf/get-promo/issues/23) | - | 6  | [Victor Ramos](http://github.com/victrck) | <ul><li>[ ] - </li></ul> |
+2ª Iteração | [#28](https://github.com/luiscarlossf/get-promo/issues/28) | - | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[x] ok </li></ul> |
+2ª Iteração | [#29](https://github.com/luiscarlossf/get-promo/issues/29) | - | 8  | [Matheus Alves ](http://github.com/MatheusAlves98)| <ul><li>[ ] - </li></ul> |
+1ª Iteração | [UC1](https://github.com/luiscarlossf/get-promo/issues/11) | 8 | 8 |  [Matheus Alves](http://github.com/MatheusAlves98)| <ul><li>[x] ok </li></ul> | 
+1ª Iteração | [UC2](https://github.com/luiscarlossf/get-promo/issues/12) | 4 | 10  | [Victor Ramos](http://github.com/victrck) | <ul><li>[x] ok </li></ul> |
+1ª Iteração | [UC4](https://github.com/luiscarlossf/get-promo/issues/14) | 11 | 11 | [Wesley Rafael](http://github.com/wesleyrf10) e [Victor Ramos](http://github.com/victrck)| <ul><li>[ ] - </li></ul> |
+1ª Iteração | [UC6](https://github.com/luiscarlossf/get-promo/issues/15) | 3 | 3   | [Luis Carlos](http://github.com/luiscarlossf) | <ul><li>[x] ok </li></ul> |
 
 ## Melhoramento
 Para essa iteração, inserimos outras issues que não são diretamente casos de usos, como [#28](https://github.com/luiscarlossf/get-promo/issues/28) e [#29](https://github.com/luiscarlossf/get-promo/issues/29) para a criação de um servidor da aplicação e criação da tela principal da aplicação, respectivamente. Assim, resolvemos muitos dos problemas encontrados na primeira iteração. 
@@ -139,15 +139,15 @@ Papel | Nome | Github |
 |Desenvolvedor e Avaliador  | Wesley Rafael  | @wesleyrf10 |
 
 ## História Planejada
-Caso de Uso   | Pontos | Responsável  | Finalizada? |
-:----: | :----------:  |:-------------: |  :---: |
-[UC10](https://github.com/luiscarlossf/get-promo/issues/21) |  3 | [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
-[#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[x] ok - </li></ul> |
-[UC4](https://github.com/luiscarlossf/get-promo/issues/14)  | 11 | [Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
-[UC8](https://github.com/luiscarlossf/get-promo/issues/19)  | 15 | [--]() | <ul><li>[ ] - </li></ul> |
-[UC12](https://github.com/luiscarlossf/get-promo/issues/22)  | 17 | [Luis Carlos](https://github.com/luiscarlossf) | <ul><li>[ ] - </li></ul> |
-[UC13](https://github.com/luiscarlossf/get-promo/issues/23)  | 6 | [Victor Ramos](https://github.com/victrck) | <ul><li>[ ] - </li></ul> |
-[UC14](https://github.com/luiscarlossf/get-promo/issues/24)  | 15 | [--]() | <ul><li>[ ] - </li></ul> |
-[UC7](https://github.com/luiscarlossf/get-promo/issues/18) |  15 | [ Luis Carlos ](http://github.com/luiscarlossf) | <ul><li>[ ] - </li></ul> |
+Iteração | Caso de Uso   | Pontos anteriores| Novos pontos | Responsável  | Finalizada? |
+:----------: | :----: | :----------:  | :----------:  |:-------------: |  :------------: |
+2ª Iteração | [UC10](https://github.com/luiscarlossf/get-promo/issues/21) | 3 |  3 | [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
+2ª Iteração | [#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[x] ok - </li></ul> |
+1ª Iteração | [UC4](https://github.com/luiscarlossf/get-promo/issues/14) | 11 | 11 | [Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
+3ª Iteração | [UC8](https://github.com/luiscarlossf/get-promo/issues/19) | -  | 15 | [--]() | <ul><li>[ ] - </li></ul> |
+3ª Iteração | [UC12](https://github.com/luiscarlossf/get-promo/issues/22) | -  | 17 | [Luis Carlos](https://github.com/luiscarlossf) | <ul><li>[ ] - </li></ul> |
+2ª Iteração | [UC13](https://github.com/luiscarlossf/get-promo/issues/23) | 6  | 6 | [Victor Ramos](https://github.com/victrck) | <ul><li>[ ] - </li></ul> |
+3ª Iteração | [UC14](https://github.com/luiscarlossf/get-promo/issues/24) | -  | 15 | [--]() | <ul><li>[ ] - </li></ul> |
+2ª Iteração | [UC7](https://github.com/luiscarlossf/get-promo/issues/18) | 9  |  17 | [ Luis Carlos ](http://github.com/luiscarlossf) | <ul><li>[ ] - </li></ul> |
 
 
