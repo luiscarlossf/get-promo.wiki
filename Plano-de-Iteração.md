@@ -142,6 +142,7 @@ Papel | Nome | Github |
 Iteração | Caso de Uso   | Pontos anteriores| Novos pontos | Responsável  | Finalizada? |
 :----------: | :----: | :----------:  | :----------:  |:-------------: |  :------------: |
 2ª Iteração | [UC11](https://github.com/luiscarlossf/get-promo/issues/16) | 11 | 11 | [Matheus Alves ](http://github.com/MatheusAlves98) | <ul><li>[x] ok </li></ul> |
+2ª Iteração | [#29](https://github.com/luiscarlossf/get-promo/issues/29) | - | 8  | [Matheus Alves ](http://github.com/MatheusAlves98)| <ul><li>[x] ok </li></ul> |
 2ª Iteração | [UC10](https://github.com/luiscarlossf/get-promo/issues/21) | 3 |  3 | [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
 2ª Iteração | [#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[x] ok - </li></ul> |
 1ª Iteração | [UC4](https://github.com/luiscarlossf/get-promo/issues/14) | 11 | 11 | [Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
