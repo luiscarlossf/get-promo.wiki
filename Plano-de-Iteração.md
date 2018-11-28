@@ -9,6 +9,7 @@ Data    | Versão | Descrição |  Autor    |
 22/11/2018 | 1.1.1          |  Definição da 3ª iteração |  Wesley |
 26/11/2018 | 1.1.2          |  Mudanças das tabelas |  Luis Carlos |
 26/11/2018 | 1.1.3          |  Atualização da retrospectiva da 2ª iteração |  Luis Carlos |
+28/11/2018 | 1.1.3          |  Atualização do documento |  Luis Carlos |
 
 # 1ª Iteração
 
