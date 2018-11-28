@@ -145,7 +145,7 @@ Caso de Uso   | Pontos | Responsável  | Finalizada? |
 [#28](https://github.com/luiscarlossf/get-promo/issues/28) | 20 |  [ Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[x] ok - </li></ul> |
 [UC4](https://github.com/luiscarlossf/get-promo/issues/14)  | 11 | [Wesley Rafael](http://github.com/wesleyrf10) | <ul><li>[ ] - </li></ul> |
 [UC8](https://github.com/luiscarlossf/get-promo/issues/19)  | 15 | [--]() | <ul><li>[ ] - </li></ul> |
-[UC12](https://github.com/luiscarlossf/get-promo/issues/22)  | 17 | [--]() | <ul><li>[ ] - </li></ul> |
+[UC12](https://github.com/luiscarlossf/get-promo/issues/22)  | 17 | [Luis Carlos](https://github.com/luiscarlossf) | <ul><li>[ ] - </li></ul> |
 [UC13](https://github.com/luiscarlossf/get-promo/issues/23)  | 6 | [Victor Ramos](https://github.com/victrck) | <ul><li>[ ] - </li></ul> |
 [UC14](https://github.com/luiscarlossf/get-promo/issues/24)  | 15 | [--]() | <ul><li>[ ] - </li></ul> |
 [UC7](https://github.com/luiscarlossf/get-promo/issues/18) |  15 | [ Luis Carlos ](http://github.com/luiscarlossf) | <ul><li>[ ] - </li></ul> |
